@@ -1,0 +1,33 @@
+test_action_persistence (test_core.Core.test_action_persistence) ... ok
+test_bm25_and_empty (test_core.Core.test_bm25_and_empty) ... ok
+test_clusters_partition_and_scope (test_core.Core.test_clusters_partition_and_scope) ... ok
+test_contract_and_cache_mock_only (test_core.Core.test_contract_and_cache_mock_only) ... ok
+test_duplicate_redaction (test_core.Core.test_duplicate_redaction) ... ok
+test_event_exact_scalar_contract (test_core.Core.test_event_exact_scalar_contract) ... ok
+test_invalid (test_core.Core.test_invalid) ... ok
+test_invalid_model_url (test_core.Core.test_invalid_model_url) ... ok
+test_model_fail_closed (test_core.Core.test_model_fail_closed) ... ok
+test_multilingual_tokenization (test_core.Core.test_multilingual_tokenization) ... ok
+test_seed_idempotent_and_separate (test_core.Core.test_seed_idempotent_and_separate) ... ok
+test_detect_modified_metric (test_evidence.Evidence.test_detect_modified_metric) ... ok
+test_detect_modified_rank (test_evidence.Evidence.test_detect_modified_rank) ... ok
+test_detect_wrong_pair_count (test_evidence.Evidence.test_detect_wrong_pair_count) ... ok
+test_real_baseline_rank_recomputation (test_evidence.Evidence.test_real_baseline_rank_recomputation) ... ok
+test_refuse_aggregate_only (test_evidence.Evidence.test_refuse_aggregate_only) ... ok
+test_refuse_baseline_as_live (test_evidence.Evidence.test_refuse_baseline_as_live) ... ok
+test_answers_ignored (test_upgrade.Upgrade.test_answers_ignored) ... ok
+test_calibration_uses_development_only (test_upgrade.Upgrade.test_calibration_uses_development_only) ... ok
+test_escape (test_upgrade.Upgrade.test_escape) ... ok
+test_privacy_filter (test_upgrade.Upgrade.test_privacy_filter) ... ok
+test_rank_metrics (test_upgrade.Upgrade.test_rank_metrics) ... ok
+test_replay_refuses_baseline_as_live (test_upgrade.Upgrade.test_replay_refuses_baseline_as_live) ... ok
+test_split_deterministic_disjoint (test_upgrade.Upgrade.test_split_deterministic_disjoint) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.204s
+
+OK
+
+PASS: original local HTTP integration suite.
+PASS: recorded evidence explorer Chromium DOM rendering and interactions at 1280px and 390px using labelled baseline preview.
+NOT RUN: new live Param 2 calls or bulk historical dataset retrieval (network DNS unavailable in this runtime); original live evaluation must be retained in the user checkout.

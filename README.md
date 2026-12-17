@@ -1,4 +1,34 @@
 # KrishiSignal
+
+<!-- KS-UPGRADE-START -->
+## KrishiSignal 2.0 — evidence and judge demo
+
+The original 48-report, 27-query controlled evaluation is retained unchanged. [Recorded evidence explorer](docs/index.html) replays the original real model outputs; it is not live inference.
+
+[Additional evaluation methodology](UPGRADE_EVIDENCE.md).
+
+Historical weak-label benchmark: **1000 reference reports, 100 held-out queries**, 323 crop/query-type categories. Relevance is a weak proxy from source metadata, not confirmed identical incidents.
+
+| Metric | BM25 | Param 2 |
+|---|---:|---:|
+| Top-1 same crop/query type | 24.00% | 28.00% |
+| Precision@5 | 14.60% | 16.00% |
+| Recall@5 | 14.58% | 16.47% |
+| MRR@5 | 30.18% | 34.02% |
+
+Actual cached matrix: 2048 dimensions, 8,192,000 bytes; local retrieval p95 1.514 ms (excludes API and cache creation).
+
+[Historical benchmark results and ranked IDs](evaluation/historical_benchmark.json).
+
+Threshold experiment (authored held-out stress cases): default 0.55 vs development-selected 0.800. False accept rate 58.33% vs 0.00%; positive success 100.00% vs 100.00%. Production threshold remains unchanged. [Detailed experiment](evaluation/threshold_calibration.json).
+
+Additional model-call inventory: `src/upgrade/calibrate.py` uses a Param probe, corpus embeddings and authored query embeddings. `src/upgrade/real_benchmark.py` uses a Param probe, one event scalar call per uncached eligible historical query/document; SQLite caches reuse. All ranking, cutoff calibration, metrics and replay are deterministic; no other model.
+
+The KCC mirror is [skylord/KCC-Sample-Dataset-100k](https://huggingface.co/datasets/skylord/KCC-Sample-Dataset-100k) (declared Apache-2.0; government data provenance not independently reconciled). Raw source and SQLite cache are not published.
+
+GitHub Pages can serve `docs/index.html` without a backend or API key. For the optional demo URL, verify the actual published page opens publicly.
+<!-- KS-UPGRADE-END -->
+
 ### Every farmer's concern. One collective signal.
 
 KrishiSignal is a local multilingual operations console for Indian agricultural extension teams. It links related farmer reports using BharatGen Param 2 Embedding, shows the original evidence and regional context, and lets an officer assign and track investigations. It does not generate advice or diagnose crops. Developed for BharatGen Embeddathon 2026 at IIT Bombay.
