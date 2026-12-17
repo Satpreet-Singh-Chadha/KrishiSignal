@@ -1,0 +1,523 @@
+{
+  "created_utc": "2026-12-16T16:57:38.363797+00:00",
+  "note": "Controlled authored examples only. 48 documents, 24 held-out paraphrases (3 per topic), 3 unrelated queries. Corpus and queries share author; not independently human validated. Recall@5 maximum is 5/6 = 0.8333. Timing includes local retrieval work; live timing includes HTTP and first-run index creation. Cross-language metrics exclude same-language documents before top-5 selection. Four cross-language relevant reports per query. Scores are not calibrated confidence.",
+  "corpus_size": 48,
+  "positive_queries": 24,
+  "negative_queries": 3,
+  "lexical": {
+    "recall_at_5": 0.2917,
+    "mrr": 0.8819,
+    "top1": 0.7917,
+    "cross_recall_at_5": 0.0521,
+    "cross_mrr": 0.125,
+    "cross_top1": 0.125,
+    "pair_precision": 1.0,
+    "pair_recall": 0.0083,
+    "pair_f1": 0.0165,
+    "pair_counts": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 119
+    },
+    "negative_queries": 3,
+    "negative_with_hits": 0,
+    "query_p95_ms": 1.328,
+    "query_median_ms": 0.577,
+    "by_language": {
+      "en": {
+        "n": 8,
+        "recall_at_5": 0.2917,
+        "mrr": 0.9375,
+        "top1": 0.875,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0
+      },
+      "hi": {
+        "n": 8,
+        "recall_at_5": 0.3125,
+        "mrr": 0.8542,
+        "top1": 0.75,
+        "cross_recall_at_5": 0.0938,
+        "cross_mrr": 0.25,
+        "cross_top1": 0.25
+      },
+      "kn": {
+        "n": 2,
+        "recall_at_5": 0.25,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0
+      },
+      "mr": {
+        "n": 4,
+        "recall_at_5": 0.2917,
+        "mrr": 0.8333,
+        "top1": 0.75,
+        "cross_recall_at_5": 0.125,
+        "cross_mrr": 0.25,
+        "cross_top1": 0.25
+      },
+      "or": {
+        "n": 2,
+        "recall_at_5": 0.25,
+        "mrr": 0.75,
+        "top1": 0.5,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0
+      }
+    },
+    "per_query": [
+      {
+        "query_id": "test-cotton_pink-0",
+        "language": "en",
+        "recall_at_5": 0.3333333333333333,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:cotton_pink-0",
+          "scenario:cotton_pink-3",
+          "scenario:cotton_water-0",
+          "scenario:maize_army-0",
+          "scenario:maize_seed-0"
+        ],
+        "cross_ranked": [],
+        "ms": 1.084
+      },
+      {
+        "query_id": "test-cotton_pink-1",
+        "language": "mr",
+        "recall_at_5": 0.5,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.5,
+        "cross_mrr": 1.0,
+        "cross_top1": 1,
+        "ranked": [
+          "scenario:cotton_pink-1",
+          "scenario:cotton_pink-4",
+          "scenario:onion_rot-4",
+          "scenario:cotton_water-1",
+          "scenario:cotton_pink-2"
+        ],
+        "cross_ranked": [
+          "scenario:cotton_pink-2",
+          "scenario:cotton_pink-5"
+        ],
+        "ms": 0.498
+      },
+      {
+        "query_id": "test-cotton_pink-2",
+        "language": "hi",
+        "recall_at_5": 0.3333333333333333,
+        "mrr": 0.5,
+        "top1": 0,
+        "cross_recall_at_5": 0.5,
+        "cross_mrr": 1.0,
+        "cross_top1": 1,
+        "ranked": [
+          "scenario:paddy_stem-2",
+          "scenario:cotton_pink-2",
+          "scenario:onion_price-2",
+          "scenario:cotton_pink-5",
+          "scenario:cotton_water-5"
+        ],
+        "cross_ranked": [
+          "scenario:cotton_pink-1",
+          "scenario:cotton_pink-4"
+        ],
+        "ms": 0.851
+      },
+      {
+        "query_id": "test-cotton_water-0",
+        "language": "en",
+        "recall_at_5": 0.16666666666666666,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:cotton_water-3",
+          "scenario:paddy_flood-0",
+          "scenario:paddy_flood-3",
+          "scenario:onion_rot-0",
+          "scenario:cotton_pink-0"
+        ],
+        "cross_ranked": [],
+        "ms": 0.99
+      },
+      {
+        "query_id": "test-cotton_water-1",
+        "language": "mr",
+        "recall_at_5": 0.16666666666666666,
+        "mrr": 0.3333333333333333,
+        "top1": 0,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:onion_price-4",
+          "scenario:onion_rot-1",
+          "scenario:cotton_water-4",
+          "scenario:cotton_pink-1",
+          "scenario:onion_price-1"
+        ],
+        "cross_ranked": [],
+        "ms": 0.378
+      },
+      {
+        "query_id": "test-cotton_water-2",
+        "language": "hi",
+        "recall_at_5": 0.3333333333333333,
+        "mrr": 0.3333333333333333,
+        "top1": 0,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:cotton_pink-5",
+          "scenario:paddy_flood-5",
+          "scenario:cotton_water-2",
+          "scenario:cotton_water-5",
+          "scenario:onion_price-2"
+        ],
+        "cross_ranked": [],
+        "ms": 0.613
+      },
+      {
+        "query_id": "test-paddy_stem-0",
+        "language": "en",
+        "recall_at_5": 0.3333333333333333,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:paddy_stem-0",
+          "scenario:paddy_stem-3",
+          "scenario:cotton_water-0",
+          "scenario:paddy_flood-3"
+        ],
+        "cross_ranked": [],
+        "ms": 0.332
+      },
+      {
+        "query_id": "test-paddy_stem-1",
+        "language": "or",
+        "recall_at_5": 0.16666666666666666,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:paddy_stem-1"
+        ],
+        "cross_ranked": [],
+        "ms": 0.603
+      },
+      {
+        "query_id": "test-paddy_stem-2",
+        "language": "hi",
+        "recall_at_5": 0.16666666666666666,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:paddy_stem-2",
+          "scenario:paddy_flood-5",
+          "scenario:maize_army-5",
+          "scenario:cotton_pink-2",
+          "scenario:paddy_flood-2"
+        ],
+        "cross_ranked": [],
+        "ms": 1.127
+      },
+      {
+        "query_id": "test-paddy_flood-0",
+        "language": "en",
+        "recall_at_5": 0.16666666666666666,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:paddy_flood-3",
+          "scenario:paddy_stem-0"
+        ],
+        "cross_ranked": [],
+        "ms": 0.337
+      },
+      {
+        "query_id": "test-paddy_flood-1",
+        "language": "or",
+        "recall_at_5": 0.3333333333333333,
+        "mrr": 0.5,
+        "top1": 0,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:paddy_stem-4",
+          "scenario:paddy_flood-1",
+          "scenario:paddy_flood-4",
+          "scenario:paddy_stem-1"
+        ],
+        "cross_ranked": [],
+        "ms": 0.472
+      },
+      {
+        "query_id": "test-paddy_flood-2",
+        "language": "hi",
+        "recall_at_5": 0.3333333333333333,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:paddy_flood-5",
+          "scenario:paddy_flood-2",
+          "scenario:cotton_water-5",
+          "scenario:maize_seed-5",
+          "scenario:paddy_stem-2"
+        ],
+        "cross_ranked": [],
+        "ms": 0.362
+      },
+      {
+        "query_id": "test-onion_price-0",
+        "language": "en",
+        "recall_at_5": 0.3333333333333333,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:onion_price-0",
+          "scenario:onion_price-3",
+          "scenario:onion_rot-0"
+        ],
+        "cross_ranked": [],
+        "ms": 0.69
+      },
+      {
+        "query_id": "test-onion_price-1",
+        "language": "mr",
+        "recall_at_5": 0.3333333333333333,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:onion_price-1",
+          "scenario:onion_price-4",
+          "scenario:cotton_water-1"
+        ],
+        "cross_ranked": [],
+        "ms": 0.671
+      },
+      {
+        "query_id": "test-onion_price-2",
+        "language": "hi",
+        "recall_at_5": 0.3333333333333333,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:onion_price-5",
+          "scenario:onion_price-2",
+          "scenario:onion_rot-5",
+          "scenario:onion_rot-2",
+          "scenario:cotton_water-2"
+        ],
+        "cross_ranked": [],
+        "ms": 0.587
+      },
+      {
+        "query_id": "test-onion_rot-0",
+        "language": "en",
+        "recall_at_5": 0.3333333333333333,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:onion_rot-0",
+          "scenario:onion_rot-3",
+          "scenario:onion_price-3",
+          "scenario:paddy_stem-0",
+          "scenario:onion_price-0"
+        ],
+        "cross_ranked": [],
+        "ms": 0.411
+      },
+      {
+        "query_id": "test-onion_rot-1",
+        "language": "mr",
+        "recall_at_5": 0.16666666666666666,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:onion_rot-4",
+          "scenario:cotton_pink-4",
+          "scenario:cotton_water-1"
+        ],
+        "cross_ranked": [],
+        "ms": 0.486
+      },
+      {
+        "query_id": "test-onion_rot-2",
+        "language": "hi",
+        "recall_at_5": 0.3333333333333333,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.25,
+        "cross_mrr": 1.0,
+        "cross_top1": 1,
+        "ranked": [
+          "scenario:onion_rot-2",
+          "scenario:onion_price-2",
+          "scenario:maize_army-2",
+          "scenario:onion_rot-5",
+          "scenario:paddy_stem-2"
+        ],
+        "cross_ranked": [
+          "scenario:onion_rot-4",
+          "scenario:cotton_pink-4"
+        ],
+        "ms": 2.187
+      },
+      {
+        "query_id": "test-maize_army-0",
+        "language": "en",
+        "recall_at_5": 0.3333333333333333,
+        "mrr": 0.5,
+        "top1": 0,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:onion_rot-0",
+          "scenario:maize_army-0",
+          "scenario:maize_army-3",
+          "scenario:paddy_stem-3",
+          "scenario:paddy_flood-0"
+        ],
+        "cross_ranked": [],
+        "ms": 0.382
+      },
+      {
+        "query_id": "test-maize_army-1",
+        "language": "kn",
+        "recall_at_5": 0.16666666666666666,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:maize_army-1"
+        ],
+        "cross_ranked": [],
+        "ms": 0.381
+      },
+      {
+        "query_id": "test-maize_army-2",
+        "language": "hi",
+        "recall_at_5": 0.3333333333333333,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:maize_army-2",
+          "scenario:paddy_stem-2",
+          "scenario:maize_army-5",
+          "scenario:onion_price-2",
+          "scenario:paddy_flood-5"
+        ],
+        "cross_ranked": [],
+        "ms": 0.888
+      },
+      {
+        "query_id": "test-maize_seed-0",
+        "language": "en",
+        "recall_at_5": 0.3333333333333333,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:maize_seed-3",
+          "scenario:paddy_flood-0",
+          "scenario:maize_seed-0",
+          "scenario:maize_army-0",
+          "scenario:maize_army-3"
+        ],
+        "cross_ranked": [],
+        "ms": 0.436
+      },
+      {
+        "query_id": "test-maize_seed-1",
+        "language": "kn",
+        "recall_at_5": 0.3333333333333333,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:maize_seed-4",
+          "scenario:maize_seed-1",
+          "scenario:maize_army-1"
+        ],
+        "cross_ranked": [],
+        "ms": 0.577
+      },
+      {
+        "query_id": "test-maize_seed-2",
+        "language": "hi",
+        "recall_at_5": 0.3333333333333333,
+        "mrr": 1.0,
+        "top1": 1,
+        "cross_recall_at_5": 0.0,
+        "cross_mrr": 0.0,
+        "cross_top1": 0,
+        "ranked": [
+          "scenario:maize_seed-2",
+          "scenario:maize_seed-5",
+          "scenario:paddy_flood-2",
+          "scenario:maize_army-2",
+          "scenario:onion_price-2"
+        ],
+        "cross_ranked": [],
+        "ms": 0.352
+      }
+    ],
+    "groups": 47
+  },
+  "param": null,
+  "param_status": "Not run: event endpoint/credentials and network required."
+}

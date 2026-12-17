@@ -1,0 +1,1 @@
+PASS: local HTTP server startup, HTML/CSP, blocked invalid Host, no secret serving, isolated datasets, dashboard, assignment persistence, search, model fail-closed, validation, multilingual intake, deduplication, CSV import and export, evaluation endpoint.

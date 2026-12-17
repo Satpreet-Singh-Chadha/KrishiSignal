@@ -1,0 +1,48 @@
+{
+  "created_utc": "2026-12-17T04:28:15.259583+00:00",
+  "note": "Participant-reported terminal output from the successful Windows run. Aggregate metrics only; original per-query JSON must be imported by the finalizer. Controlled authored corpus (48 reports, 24 positive paraphrases, 3 unrelated queries); not independent field validation.",
+  "corpus_size": 48,
+  "positive_queries": 24,
+  "negative_queries": 3,
+  "param_status": "Live participant run reported in terminal; original per-query file not yet imported.",
+  "lexical": {
+    "recall_at_5": 0.2917,
+    "mrr": 0.8819,
+    "top1": 0.7917,
+    "cross_recall_at_5": 0.0521,
+    "cross_mrr": 0.125,
+    "cross_top1": 0.125,
+    "pair_precision": 1.0,
+    "pair_recall": 0.0083,
+    "pair_f1": 0.0165,
+    "negative_queries": 3,
+    "negative_with_hits": 0,
+    "query_p95_ms": 0.318,
+    "query_median_ms": 0.268,
+    "groups": 47
+  },
+  "param": {
+    "recall_at_5": 0.7292,
+    "mrr": 1.0,
+    "top1": 1,
+    "cross_recall_at_5": 0.8854,
+    "cross_mrr": 0.9722,
+    "cross_top1": 0.9583,
+    "pair_precision": 1.0,
+    "pair_recall": 0.6833,
+    "pair_f1": 0.8119,
+    "negative_queries": 3,
+    "negative_with_hits": 1,
+    "query_p95_ms": 2147.61,
+    "query_median_ms": 1465.003,
+    "groups": 14
+  },
+  "smoke": {
+    "shape": [
+      2,
+      2048
+    ],
+    "example_cosine": 0.9124093055725098
+  },
+  "evidence_kind": "participant_terminal_summary_not_raw"
+}

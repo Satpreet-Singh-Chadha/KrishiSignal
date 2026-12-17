@@ -1,0 +1,19 @@
+{
+  "note": "Synthetic stress workload; repeated texts with distinct IDs and dates. No semantic model inference. Single local process; not production capacity. Latency is median of 3 local lexical searches and one cluster build.",
+  "runs": [
+    {
+      "records": 1000,
+      "ingest_seconds": 0.0365,
+      "lexical_cluster_seconds": 0.018,
+      "groups": 60,
+      "lexical_search_median_ms": 9.966
+    },
+    {
+      "records": 5000,
+      "ingest_seconds": 0.1762,
+      "lexical_cluster_seconds": 0.1136,
+      "groups": 60,
+      "lexical_search_median_ms": 40.835
+    }
+  ]
+}

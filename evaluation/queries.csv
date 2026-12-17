@@ -1,0 +1,28 @@
+id,date,state,district,crop,language,text,label
+test-cotton_pink-0,2026-12-15,Maharashtra,Jalna,Cotton,en,How to deal with pink caterpillars eating cotton bolls?,cotton_pink
+test-cotton_pink-1,2026-12-15,Maharashtra,Jalna,Cotton,mr,कापसाच्या बोंडात गुलाबी अळ्या आहेत काय करावे?,cotton_pink
+test-cotton_pink-2,2026-12-15,Maharashtra,Jalna,Cotton,hi,कपास में गुलाबी इल्ली का प्रकोप है,cotton_pink
+test-cotton_water-0,2026-12-15,Maharashtra,Jalna,Cotton,en,No water for irrigating the cotton field,cotton_water
+test-cotton_water-1,2026-12-15,Maharashtra,Jalna,Cotton,mr,कापूस पाण्याअभावी सुकत आहे,cotton_water
+test-cotton_water-2,2026-12-15,Maharashtra,Jalna,Cotton,hi,कपास की फसल को सिंचाई का पानी नहीं मिल रहा,cotton_water
+test-paddy_stem-0,2026-12-15,Odisha,Cuttack,Paddy,en,Stem borer attacking my rice plants,paddy_stem
+test-paddy_stem-1,2026-12-15,Odisha,Cuttack,Paddy,or,ଧାନରେ କାଣ୍ଡ ବିନ୍ଧା ପୋକର ସମସ୍ୟା,paddy_stem
+test-paddy_stem-2,2026-12-15,Odisha,Cuttack,Paddy,hi,धान के तने में छेद करने वाला कीड़ा,paddy_stem
+test-paddy_flood-0,2026-12-15,Odisha,Cuttack,Paddy,en,Rice fields underwater following intense rainfall,paddy_flood
+test-paddy_flood-1,2026-12-15,Odisha,Cuttack,Paddy,or,ବନ୍ୟାରେ ଧାନ ଗଛ ପାଣିରେ ବୁଡ଼ିଛି,paddy_flood
+test-paddy_flood-2,2026-12-15,Odisha,Cuttack,Paddy,hi,बारिश के बाद धान के खेत में पानी भर गया,paddy_flood
+test-onion_price-0,2026-12-15,Maharashtra,Nashik,Onion,en,Wholesale onion rates have dropped sharply,onion_price
+test-onion_price-1,2026-12-15,Maharashtra,Nashik,Onion,mr,कांद्याला योग्य बाजारभाव मिळत नाही,onion_price
+test-onion_price-2,2026-12-15,Maharashtra,Nashik,Onion,hi,मंडी में प्याज के दाम बहुत कम हैं,onion_price
+test-onion_rot-0,2026-12-15,Maharashtra,Nashik,Onion,en,Rot damage in stored onion bulbs,onion_rot
+test-onion_rot-1,2026-12-15,Maharashtra,Nashik,Onion,mr,साठवलेले कांदे कुजायला लागले आहेत,onion_rot
+test-onion_rot-2,2026-12-15,Maharashtra,Nashik,Onion,hi,भंडार में प्याज खराब होकर सड़ रहा है,onion_rot
+test-maize_army-0,2026-12-15,Karnataka,Belagavi,Maize,en,Armyworm infestation in the maize crop,maize_army
+test-maize_army-1,2026-12-15,Karnataka,Belagavi,Maize,kn,ಮೆಕ್ಕೆಜೋಳಕ್ಕೆ ಸೈನಿಕ ಹುಳು ಕಾಟ,maize_army
+test-maize_army-2,2026-12-15,Karnataka,Belagavi,Maize,hi,मक्का में फॉल आर्मीवर्म का प्रकोप,maize_army
+test-maize_seed-0,2026-12-15,Karnataka,Belagavi,Maize,en,Maize seed germination failure after sowing,maize_seed
+test-maize_seed-1,2026-12-15,Karnataka,Belagavi,Maize,kn,ಬಿತ್ತಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆಯಾಗಿಲ್ಲ,maize_seed
+test-maize_seed-2,2026-12-15,Karnataka,Belagavi,Maize,hi,मक्का के बीजों का अंकुरण नहीं हो रहा,maize_seed
+negative-0,2026-12-15,,,,en,How do I renew my driving licence?,NONE
+negative-1,2026-12-15,,,,hi,रेलवे टिकट कैसे बुक करें?,NONE
+negative-2,2026-12-15,,,,kn,ನನ್ನ ಬ್ಯಾಂಕ್ ಕಾರ್ಡ್ ಕಳೆದುಹೋಗಿದೆ,NONE

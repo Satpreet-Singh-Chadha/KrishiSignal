@@ -1,0 +1,367 @@
+﻿engine,query_id,query_language,query,query_topic,ranking_type,rank,report_id,report_language,returned_text,same_topic
+lexical,test-cotton_pink-0,en,How to deal with pink caterpillars eating cotton bolls?,cotton_pink,ranked,1,scenario:cotton_pink-0,en,Pink bollworm larvae found inside cotton bolls,1
+lexical,test-cotton_pink-0,en,How to deal with pink caterpillars eating cotton bolls?,cotton_pink,ranked,2,scenario:cotton_pink-3,en,Cotton bolls are damaged by pink bollworm,1
+lexical,test-cotton_pink-0,en,How to deal with pink caterpillars eating cotton bolls?,cotton_pink,ranked,3,scenario:cotton_water-0,en,Cotton plants wilting due to lack of irrigation,0
+lexical,test-cotton_pink-0,en,How to deal with pink caterpillars eating cotton bolls?,cotton_pink,ranked,4,scenario:maize_army-0,en,Fall armyworm eating maize leaves and whorls,0
+lexical,test-cotton_pink-0,en,How to deal with pink caterpillars eating cotton bolls?,cotton_pink,ranked,5,scenario:maize_seed-0,en,Purchased maize seeds failed to germinate,0
+lexical,test-cotton_pink-0,en,How to deal with pink caterpillars eating cotton bolls?,cotton_pink,cross_ranked,,,,,
+lexical,test-cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी अळ्या आहेत काय करावे?,cotton_pink,ranked,1,scenario:cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी बोंडअळी दिसत आहे,1
+lexical,test-cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी अळ्या आहेत काय करावे?,cotton_pink,ranked,2,scenario:cotton_pink-4,mr,कापसाची बोंडे गुलाबी अळीमुळे खराब होत आहेत,1
+lexical,test-cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी अळ्या आहेत काय करावे?,cotton_pink,ranked,3,scenario:onion_rot-4,mr,गोदामातील कांदे खराब होत आहेत,0
+lexical,test-cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी अळ्या आहेत काय करावे?,cotton_pink,ranked,4,scenario:cotton_water-1,mr,पाणी मिळत नसल्याने कापसाची झाडे कोमेजत आहेत,0
+lexical,test-cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी अळ्या आहेत काय करावे?,cotton_pink,ranked,5,scenario:cotton_pink-2,hi,कपास के टिंडों में गुलाबी सुंडी दिखाई दे रही है,1
+lexical,test-cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी अळ्या आहेत काय करावे?,cotton_pink,cross_ranked,1,scenario:cotton_pink-2,hi,कपास के टिंडों में गुलाबी सुंडी दिखाई दे रही है,1
+lexical,test-cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी अळ्या आहेत काय करावे?,cotton_pink,cross_ranked,2,scenario:cotton_pink-5,hi,गुलाबी सुंडी कपास की फसल को नुकसान पहुँचा रही है,1
+lexical,test-cotton_pink-2,hi,कपास में गुलाबी इल्ली का प्रकोप है,cotton_pink,ranked,1,scenario:paddy_stem-2,hi,धान में तना छेदक कीट का प्रकोप है,0
+lexical,test-cotton_pink-2,hi,कपास में गुलाबी इल्ली का प्रकोप है,cotton_pink,ranked,2,scenario:cotton_pink-2,hi,कपास के टिंडों में गुलाबी सुंडी दिखाई दे रही है,1
+lexical,test-cotton_pink-2,hi,कपास में गुलाबी इल्ली का प्रकोप है,cotton_pink,ranked,3,scenario:onion_price-2,hi,मंडी में प्याज का भाव गिर रहा है,0
+lexical,test-cotton_pink-2,hi,कपास में गुलाबी इल्ली का प्रकोप है,cotton_pink,ranked,4,scenario:cotton_pink-5,hi,गुलाबी सुंडी कपास की फसल को नुकसान पहुँचा रही है,1
+lexical,test-cotton_pink-2,hi,कपास में गुलाबी इल्ली का प्रकोप है,cotton_pink,ranked,5,scenario:cotton_water-5,hi,कपास के खेत की मिट्टी सूखी है पानी की कमी है,0
+lexical,test-cotton_pink-2,hi,कपास में गुलाबी इल्ली का प्रकोप है,cotton_pink,cross_ranked,1,scenario:cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी बोंडअळी दिसत आहे,1
+lexical,test-cotton_pink-2,hi,कपास में गुलाबी इल्ली का प्रकोप है,cotton_pink,cross_ranked,2,scenario:cotton_pink-4,mr,कापसाची बोंडे गुलाबी अळीमुळे खराब होत आहेत,1
+lexical,test-cotton_water-0,en,No water for irrigating the cotton field,cotton_water,ranked,1,scenario:cotton_water-3,en,Dry soil and insufficient water for cotton,1
+lexical,test-cotton_water-0,en,No water for irrigating the cotton field,cotton_water,ranked,2,scenario:paddy_flood-0,en,Floodwater submerged the paddy field after heavy rain,0
+lexical,test-cotton_water-0,en,No water for irrigating the cotton field,cotton_water,ranked,3,scenario:paddy_flood-3,en,Standing water damaging submerged rice seedlings,0
+lexical,test-cotton_water-0,en,No water for irrigating the cotton field,cotton_water,ranked,4,scenario:onion_rot-0,en,Stored onion bulbs rotting in the warehouse,0
+lexical,test-cotton_water-0,en,No water for irrigating the cotton field,cotton_water,ranked,5,scenario:cotton_pink-0,en,Pink bollworm larvae found inside cotton bolls,0
+lexical,test-cotton_water-0,en,No water for irrigating the cotton field,cotton_water,cross_ranked,,,,,
+lexical,test-cotton_water-1,mr,कापूस पाण्याअभावी सुकत आहे,cotton_water,ranked,1,scenario:onion_price-4,mr,कांद्याचा बाजारभाव घसरला आहे,0
+lexical,test-cotton_water-1,mr,कापूस पाण्याअभावी सुकत आहे,cotton_water,ranked,2,scenario:onion_rot-1,mr,साठवणुकीत कांदा कुजत आहे,0
+lexical,test-cotton_water-1,mr,कापूस पाण्याअभावी सुकत आहे,cotton_water,ranked,3,scenario:cotton_water-4,mr,कापसाला पाणी कमी पडत आहे,1
+lexical,test-cotton_water-1,mr,कापूस पाण्याअभावी सुकत आहे,cotton_water,ranked,4,scenario:cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी बोंडअळी दिसत आहे,0
+lexical,test-cotton_water-1,mr,कापूस पाण्याअभावी सुकत आहे,cotton_water,ranked,5,scenario:onion_price-1,mr,कांद्याला बाजारात कमी भाव मिळत आहे,0
+lexical,test-cotton_water-1,mr,कापूस पाण्याअभावी सुकत आहे,cotton_water,cross_ranked,,,,,
+lexical,test-cotton_water-2,hi,कपास की फसल को सिंचाई का पानी नहीं मिल रहा,cotton_water,ranked,1,scenario:cotton_pink-5,hi,गुलाबी सुंडी कपास की फसल को नुकसान पहुँचा रही है,0
+lexical,test-cotton_water-2,hi,कपास की फसल को सिंचाई का पानी नहीं मिल रहा,cotton_water,ranked,2,scenario:paddy_flood-5,hi,बाढ़ का पानी धान की फसल में भर गया,0
+lexical,test-cotton_water-2,hi,कपास की फसल को सिंचाई का पानी नहीं मिल रहा,cotton_water,ranked,3,scenario:cotton_water-2,hi,सिंचाई नहीं मिलने से कपास के पौधे मुरझा रहे हैं,1
+lexical,test-cotton_water-2,hi,कपास की फसल को सिंचाई का पानी नहीं मिल रहा,cotton_water,ranked,4,scenario:cotton_water-5,hi,कपास के खेत की मिट्टी सूखी है पानी की कमी है,1
+lexical,test-cotton_water-2,hi,कपास की फसल को सिंचाई का पानी नहीं मिल रहा,cotton_water,ranked,5,scenario:onion_price-2,hi,मंडी में प्याज का भाव गिर रहा है,0
+lexical,test-cotton_water-2,hi,कपास की फसल को सिंचाई का पानी नहीं मिल रहा,cotton_water,cross_ranked,,,,,
+lexical,test-paddy_stem-0,en,Stem borer attacking my rice plants,paddy_stem,ranked,1,scenario:paddy_stem-0,en,Rice stem borer causing dead hearts in paddy,1
+lexical,test-paddy_stem-0,en,Stem borer attacking my rice plants,paddy_stem,ranked,2,scenario:paddy_stem-3,en,Paddy shoots drying from stem borer infestation,1
+lexical,test-paddy_stem-0,en,Stem borer attacking my rice plants,paddy_stem,ranked,3,scenario:cotton_water-0,en,Cotton plants wilting due to lack of irrigation,0
+lexical,test-paddy_stem-0,en,Stem borer attacking my rice plants,paddy_stem,ranked,4,scenario:paddy_flood-3,en,Standing water damaging submerged rice seedlings,0
+lexical,test-paddy_stem-0,en,Stem borer attacking my rice plants,paddy_stem,cross_ranked,,,,,
+lexical,test-paddy_stem-1,or,ଧାନରେ କାଣ୍ଡ ବିନ୍ଧା ପୋକର ସମସ୍ୟା,paddy_stem,ranked,1,scenario:paddy_stem-1,or,ଧାନ ଗଛର କାଣ୍ଡ ବିନ୍ଧା ପୋକ ଲାଗିଛି,1
+lexical,test-paddy_stem-1,or,ଧାନରେ କାଣ୍ଡ ବିନ୍ଧା ପୋକର ସମସ୍ୟା,paddy_stem,cross_ranked,,,,,
+lexical,test-paddy_stem-2,hi,धान के तने में छेद करने वाला कीड़ा,paddy_stem,ranked,1,scenario:paddy_stem-2,hi,धान में तना छेदक कीट का प्रकोप है,1
+lexical,test-paddy_stem-2,hi,धान के तने में छेद करने वाला कीड़ा,paddy_stem,ranked,2,scenario:paddy_flood-5,hi,बाढ़ का पानी धान की फसल में भर गया,0
+lexical,test-paddy_stem-2,hi,धान के तने में छेद करने वाला कीड़ा,paddy_stem,ranked,3,scenario:maize_army-5,hi,मक्के के पौधे में सैनिक कीट का हमला,0
+lexical,test-paddy_stem-2,hi,धान के तने में छेद करने वाला कीड़ा,paddy_stem,ranked,4,scenario:cotton_pink-2,hi,कपास के टिंडों में गुलाबी सुंडी दिखाई दे रही है,0
+lexical,test-paddy_stem-2,hi,धान के तने में छेद करने वाला कीड़ा,paddy_stem,ranked,5,scenario:paddy_flood-2,hi,भारी बारिश से धान का खेत जलमग्न हो गया,0
+lexical,test-paddy_stem-2,hi,धान के तने में छेद करने वाला कीड़ा,paddy_stem,cross_ranked,,,,,
+lexical,test-paddy_flood-0,en,Rice fields underwater following intense rainfall,paddy_flood,ranked,1,scenario:paddy_flood-3,en,Standing water damaging submerged rice seedlings,1
+lexical,test-paddy_flood-0,en,Rice fields underwater following intense rainfall,paddy_flood,ranked,2,scenario:paddy_stem-0,en,Rice stem borer causing dead hearts in paddy,0
+lexical,test-paddy_flood-0,en,Rice fields underwater following intense rainfall,paddy_flood,cross_ranked,,,,,
+lexical,test-paddy_flood-1,or,ବନ୍ୟାରେ ଧାନ ଗଛ ପାଣିରେ ବୁଡ଼ିଛି,paddy_flood,ranked,1,scenario:paddy_stem-4,or,ଧାନ କାଣ୍ଡରେ ପୋକ ଯୋଗୁଁ ଗଛ ଶୁଖୁଛି,0
+lexical,test-paddy_flood-1,or,ବନ୍ୟାରେ ଧାନ ଗଛ ପାଣିରେ ବୁଡ଼ିଛି,paddy_flood,ranked,2,scenario:paddy_flood-1,or,ପ୍ରବଳ ବର୍ଷାରେ ଧାନ ଜମି ବୁଡ଼ିଯାଇଛି,1
+lexical,test-paddy_flood-1,or,ବନ୍ୟାରେ ଧାନ ଗଛ ପାଣିରେ ବୁଡ଼ିଛି,paddy_flood,ranked,3,scenario:paddy_flood-4,or,ଧାନ ଜମିରେ ବନ୍ୟା ପାଣି ଜମିଛି,1
+lexical,test-paddy_flood-1,or,ବନ୍ୟାରେ ଧାନ ଗଛ ପାଣିରେ ବୁଡ଼ିଛି,paddy_flood,ranked,4,scenario:paddy_stem-1,or,ଧାନ ଗଛର କାଣ୍ଡ ବିନ୍ଧା ପୋକ ଲାଗିଛି,0
+lexical,test-paddy_flood-1,or,ବନ୍ୟାରେ ଧାନ ଗଛ ପାଣିରେ ବୁଡ଼ିଛି,paddy_flood,cross_ranked,,,,,
+lexical,test-paddy_flood-2,hi,बारिश के बाद धान के खेत में पानी भर गया,paddy_flood,ranked,1,scenario:paddy_flood-5,hi,बाढ़ का पानी धान की फसल में भर गया,1
+lexical,test-paddy_flood-2,hi,बारिश के बाद धान के खेत में पानी भर गया,paddy_flood,ranked,2,scenario:paddy_flood-2,hi,भारी बारिश से धान का खेत जलमग्न हो गया,1
+lexical,test-paddy_flood-2,hi,बारिश के बाद धान के खेत में पानी भर गया,paddy_flood,ranked,3,scenario:cotton_water-5,hi,कपास के खेत की मिट्टी सूखी है पानी की कमी है,0
+lexical,test-paddy_flood-2,hi,बारिश के बाद धान के खेत में पानी भर गया,paddy_flood,ranked,4,scenario:maize_seed-5,hi,मक्का की बुवाई के बाद बीज नहीं उगे,0
+lexical,test-paddy_flood-2,hi,बारिश के बाद धान के खेत में पानी भर गया,paddy_flood,ranked,5,scenario:paddy_stem-2,hi,धान में तना छेदक कीट का प्रकोप है,0
+lexical,test-paddy_flood-2,hi,बारिश के बाद धान के खेत में पानी भर गया,paddy_flood,cross_ranked,,,,,
+lexical,test-onion_price-0,en,Wholesale onion rates have dropped sharply,onion_price,ranked,1,scenario:onion_price-0,en,Onion selling price at local wholesale market is falling,1
+lexical,test-onion_price-0,en,Wholesale onion rates have dropped sharply,onion_price,ranked,2,scenario:onion_price-3,en,Onion growers receiving low mandi prices,1
+lexical,test-onion_price-0,en,Wholesale onion rates have dropped sharply,onion_price,ranked,3,scenario:onion_rot-0,en,Stored onion bulbs rotting in the warehouse,0
+lexical,test-onion_price-0,en,Wholesale onion rates have dropped sharply,onion_price,cross_ranked,,,,,
+lexical,test-onion_price-1,mr,कांद्याला योग्य बाजारभाव मिळत नाही,onion_price,ranked,1,scenario:onion_price-1,mr,कांद्याला बाजारात कमी भाव मिळत आहे,1
+lexical,test-onion_price-1,mr,कांद्याला योग्य बाजारभाव मिळत नाही,onion_price,ranked,2,scenario:onion_price-4,mr,कांद्याचा बाजारभाव घसरला आहे,1
+lexical,test-onion_price-1,mr,कांद्याला योग्य बाजारभाव मिळत नाही,onion_price,ranked,3,scenario:cotton_water-1,mr,पाणी मिळत नसल्याने कापसाची झाडे कोमेजत आहेत,0
+lexical,test-onion_price-1,mr,कांद्याला योग्य बाजारभाव मिळत नाही,onion_price,cross_ranked,,,,,
+lexical,test-onion_price-2,hi,मंडी में प्याज के दाम बहुत कम हैं,onion_price,ranked,1,scenario:onion_price-5,hi,प्याज बेचने पर बहुत कम दाम मिल रहे हैं,1
+lexical,test-onion_price-2,hi,मंडी में प्याज के दाम बहुत कम हैं,onion_price,ranked,2,scenario:onion_price-2,hi,मंडी में प्याज का भाव गिर रहा है,1
+lexical,test-onion_price-2,hi,मंडी में प्याज के दाम बहुत कम हैं,onion_price,ranked,3,scenario:onion_rot-5,hi,भंडारण के दौरान प्याज की गांठें सड़ रही हैं,0
+lexical,test-onion_price-2,hi,मंडी में प्याज के दाम बहुत कम हैं,onion_price,ranked,4,scenario:onion_rot-2,hi,गोदाम में रखा प्याज सड़ रहा है,0
+lexical,test-onion_price-2,hi,मंडी में प्याज के दाम बहुत कम हैं,onion_price,ranked,5,scenario:cotton_water-2,hi,सिंचाई नहीं मिलने से कपास के पौधे मुरझा रहे हैं,0
+lexical,test-onion_price-2,hi,मंडी में प्याज के दाम बहुत कम हैं,onion_price,cross_ranked,,,,,
+lexical,test-onion_rot-0,en,Rot damage in stored onion bulbs,onion_rot,ranked,1,scenario:onion_rot-0,en,Stored onion bulbs rotting in the warehouse,1
+lexical,test-onion_rot-0,en,Rot damage in stored onion bulbs,onion_rot,ranked,2,scenario:onion_rot-3,en,Onions developing rot during storage,1
+lexical,test-onion_rot-0,en,Rot damage in stored onion bulbs,onion_rot,ranked,3,scenario:onion_price-3,en,Onion growers receiving low mandi prices,0
+lexical,test-onion_rot-0,en,Rot damage in stored onion bulbs,onion_rot,ranked,4,scenario:paddy_stem-0,en,Rice stem borer causing dead hearts in paddy,0
+lexical,test-onion_rot-0,en,Rot damage in stored onion bulbs,onion_rot,ranked,5,scenario:onion_price-0,en,Onion selling price at local wholesale market is falling,0
+lexical,test-onion_rot-0,en,Rot damage in stored onion bulbs,onion_rot,cross_ranked,,,,,
+lexical,test-onion_rot-1,mr,साठवलेले कांदे कुजायला लागले आहेत,onion_rot,ranked,1,scenario:onion_rot-4,mr,गोदामातील कांदे खराब होत आहेत,1
+lexical,test-onion_rot-1,mr,साठवलेले कांदे कुजायला लागले आहेत,onion_rot,ranked,2,scenario:cotton_pink-4,mr,कापसाची बोंडे गुलाबी अळीमुळे खराब होत आहेत,0
+lexical,test-onion_rot-1,mr,साठवलेले कांदे कुजायला लागले आहेत,onion_rot,ranked,3,scenario:cotton_water-1,mr,पाणी मिळत नसल्याने कापसाची झाडे कोमेजत आहेत,0
+lexical,test-onion_rot-1,mr,साठवलेले कांदे कुजायला लागले आहेत,onion_rot,cross_ranked,,,,,
+lexical,test-onion_rot-2,hi,भंडार में प्याज खराब होकर सड़ रहा है,onion_rot,ranked,1,scenario:onion_rot-2,hi,गोदाम में रखा प्याज सड़ रहा है,1
+lexical,test-onion_rot-2,hi,भंडार में प्याज खराब होकर सड़ रहा है,onion_rot,ranked,2,scenario:onion_price-2,hi,मंडी में प्याज का भाव गिर रहा है,0
+lexical,test-onion_rot-2,hi,भंडार में प्याज खराब होकर सड़ रहा है,onion_rot,ranked,3,scenario:maize_army-2,hi,मक्का में फॉल आर्मीवर्म पत्तियाँ खा रहा है,0
+lexical,test-onion_rot-2,hi,भंडार में प्याज खराब होकर सड़ रहा है,onion_rot,ranked,4,scenario:onion_rot-5,hi,भंडारण के दौरान प्याज की गांठें सड़ रही हैं,1
+lexical,test-onion_rot-2,hi,भंडार में प्याज खराब होकर सड़ रहा है,onion_rot,ranked,5,scenario:paddy_stem-2,hi,धान में तना छेदक कीट का प्रकोप है,0
+lexical,test-onion_rot-2,hi,भंडार में प्याज खराब होकर सड़ रहा है,onion_rot,cross_ranked,1,scenario:onion_rot-4,mr,गोदामातील कांदे खराब होत आहेत,1
+lexical,test-onion_rot-2,hi,भंडार में प्याज खराब होकर सड़ रहा है,onion_rot,cross_ranked,2,scenario:cotton_pink-4,mr,कापसाची बोंडे गुलाबी अळीमुळे खराब होत आहेत,0
+lexical,test-maize_army-0,en,Armyworm infestation in the maize crop,maize_army,ranked,1,scenario:onion_rot-0,en,Stored onion bulbs rotting in the warehouse,0
+lexical,test-maize_army-0,en,Armyworm infestation in the maize crop,maize_army,ranked,2,scenario:maize_army-0,en,Fall armyworm eating maize leaves and whorls,1
+lexical,test-maize_army-0,en,Armyworm infestation in the maize crop,maize_army,ranked,3,scenario:maize_army-3,en,Maize leaves full of holes from fall armyworm,1
+lexical,test-maize_army-0,en,Armyworm infestation in the maize crop,maize_army,ranked,4,scenario:paddy_stem-3,en,Paddy shoots drying from stem borer infestation,0
+lexical,test-maize_army-0,en,Armyworm infestation in the maize crop,maize_army,ranked,5,scenario:paddy_flood-0,en,Floodwater submerged the paddy field after heavy rain,0
+lexical,test-maize_army-0,en,Armyworm infestation in the maize crop,maize_army,cross_ranked,,,,,
+lexical,test-maize_army-1,kn,ಮೆಕ್ಕೆಜೋಳಕ್ಕೆ ಸೈನಿಕ ಹುಳು ಕಾಟ,maize_army,ranked,1,scenario:maize_army-1,kn,ಮೆಕ್ಕೆಜೋಳದ ಸುಳಿಯಲ್ಲಿ ಸೈನಿಕ ಹುಳು ಎಲೆಗಳನ್ನು ತಿನ್ನುತ್ತಿದೆ,1
+lexical,test-maize_army-1,kn,ಮೆಕ್ಕೆಜೋಳಕ್ಕೆ ಸೈನಿಕ ಹುಳು ಕಾಟ,maize_army,cross_ranked,,,,,
+lexical,test-maize_army-2,hi,मक्का में फॉल आर्मीवर्म का प्रकोप,maize_army,ranked,1,scenario:maize_army-2,hi,मक्का में फॉल आर्मीवर्म पत्तियाँ खा रहा है,1
+lexical,test-maize_army-2,hi,मक्का में फॉल आर्मीवर्म का प्रकोप,maize_army,ranked,2,scenario:paddy_stem-2,hi,धान में तना छेदक कीट का प्रकोप है,0
+lexical,test-maize_army-2,hi,मक्का में फॉल आर्मीवर्म का प्रकोप,maize_army,ranked,3,scenario:maize_army-5,hi,मक्के के पौधे में सैनिक कीट का हमला,1
+lexical,test-maize_army-2,hi,मक्का में फॉल आर्मीवर्म का प्रकोप,maize_army,ranked,4,scenario:onion_price-2,hi,मंडी में प्याज का भाव गिर रहा है,0
+lexical,test-maize_army-2,hi,मक्का में फॉल आर्मीवर्म का प्रकोप,maize_army,ranked,5,scenario:paddy_flood-5,hi,बाढ़ का पानी धान की फसल में भर गया,0
+lexical,test-maize_army-2,hi,मक्का में फॉल आर्मीवर्म का प्रकोप,maize_army,cross_ranked,,,,,
+lexical,test-maize_seed-0,en,Maize seed germination failure after sowing,maize_seed,ranked,1,scenario:maize_seed-3,en,Poor emergence from newly planted maize seed,1
+lexical,test-maize_seed-0,en,Maize seed germination failure after sowing,maize_seed,ranked,2,scenario:paddy_flood-0,en,Floodwater submerged the paddy field after heavy rain,0
+lexical,test-maize_seed-0,en,Maize seed germination failure after sowing,maize_seed,ranked,3,scenario:maize_seed-0,en,Purchased maize seeds failed to germinate,1
+lexical,test-maize_seed-0,en,Maize seed germination failure after sowing,maize_seed,ranked,4,scenario:maize_army-0,en,Fall armyworm eating maize leaves and whorls,0
+lexical,test-maize_seed-0,en,Maize seed germination failure after sowing,maize_seed,ranked,5,scenario:maize_army-3,en,Maize leaves full of holes from fall armyworm,0
+lexical,test-maize_seed-0,en,Maize seed germination failure after sowing,maize_seed,cross_ranked,,,,,
+lexical,test-maize_seed-1,kn,ಬಿತ್ತಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆಯಾಗಿಲ್ಲ,maize_seed,ranked,1,scenario:maize_seed-4,kn,ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆ ಕಡಿಮೆಯಾಗಿದೆ,1
+lexical,test-maize_seed-1,kn,ಬಿತ್ತಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆಯಾಗಿಲ್ಲ,maize_seed,ranked,2,scenario:maize_seed-1,kn,ಖರೀದಿಸಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜಗಳು ಮೊಳಕೆಯೊಡೆಯುತ್ತಿಲ್ಲ,1
+lexical,test-maize_seed-1,kn,ಬಿತ್ತಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆಯಾಗಿಲ್ಲ,maize_seed,ranked,3,scenario:maize_army-1,kn,ಮೆಕ್ಕೆಜೋಳದ ಸುಳಿಯಲ್ಲಿ ಸೈನಿಕ ಹುಳು ಎಲೆಗಳನ್ನು ತಿನ್ನುತ್ತಿದೆ,0
+lexical,test-maize_seed-1,kn,ಬಿತ್ತಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆಯಾಗಿಲ್ಲ,maize_seed,cross_ranked,,,,,
+lexical,test-maize_seed-2,hi,मक्का के बीजों का अंकुरण नहीं हो रहा,maize_seed,ranked,1,scenario:maize_seed-2,hi,खरीदे हुए मक्का के बीज अंकुरित नहीं हुए,1
+lexical,test-maize_seed-2,hi,मक्का के बीजों का अंकुरण नहीं हो रहा,maize_seed,ranked,2,scenario:maize_seed-5,hi,मक्का की बुवाई के बाद बीज नहीं उगे,1
+lexical,test-maize_seed-2,hi,मक्का के बीजों का अंकुरण नहीं हो रहा,maize_seed,ranked,3,scenario:paddy_flood-2,hi,भारी बारिश से धान का खेत जलमग्न हो गया,0
+lexical,test-maize_seed-2,hi,मक्का के बीजों का अंकुरण नहीं हो रहा,maize_seed,ranked,4,scenario:maize_army-2,hi,मक्का में फॉल आर्मीवर्म पत्तियाँ खा रहा है,0
+lexical,test-maize_seed-2,hi,मक्का के बीजों का अंकुरण नहीं हो रहा,maize_seed,ranked,5,scenario:onion_price-2,hi,मंडी में प्याज का भाव गिर रहा है,0
+lexical,test-maize_seed-2,hi,मक्का के बीजों का अंकुरण नहीं हो रहा,maize_seed,cross_ranked,,,,,
+param,test-cotton_pink-0,en,How to deal with pink caterpillars eating cotton bolls?,cotton_pink,ranked,1,scenario:cotton_pink-3,en,Cotton bolls are damaged by pink bollworm,1
+param,test-cotton_pink-0,en,How to deal with pink caterpillars eating cotton bolls?,cotton_pink,ranked,2,scenario:cotton_pink-0,en,Pink bollworm larvae found inside cotton bolls,1
+param,test-cotton_pink-0,en,How to deal with pink caterpillars eating cotton bolls?,cotton_pink,ranked,3,scenario:maize_army-5,hi,मक्के के पौधे में सैनिक कीट का हमला,0
+param,test-cotton_pink-0,en,How to deal with pink caterpillars eating cotton bolls?,cotton_pink,ranked,4,scenario:maize_army-0,en,Fall armyworm eating maize leaves and whorls,0
+param,test-cotton_pink-0,en,How to deal with pink caterpillars eating cotton bolls?,cotton_pink,ranked,5,scenario:maize_army-2,hi,मक्का में फॉल आर्मीवर्म पत्तियाँ खा रहा है,0
+param,test-cotton_pink-0,en,How to deal with pink caterpillars eating cotton bolls?,cotton_pink,cross_ranked,1,scenario:maize_army-5,hi,मक्के के पौधे में सैनिक कीट का हमला,0
+param,test-cotton_pink-0,en,How to deal with pink caterpillars eating cotton bolls?,cotton_pink,cross_ranked,2,scenario:maize_army-2,hi,मक्का में फॉल आर्मीवर्म पत्तियाँ खा रहा है,0
+param,test-cotton_pink-0,en,How to deal with pink caterpillars eating cotton bolls?,cotton_pink,cross_ranked,3,scenario:cotton_pink-4,mr,कापसाची बोंडे गुलाबी अळीमुळे खराब होत आहेत,1
+param,test-cotton_pink-0,en,How to deal with pink caterpillars eating cotton bolls?,cotton_pink,cross_ranked,4,scenario:cotton_pink-5,hi,गुलाबी सुंडी कपास की फसल को नुकसान पहुँचा रही है,1
+param,test-cotton_pink-0,en,How to deal with pink caterpillars eating cotton bolls?,cotton_pink,cross_ranked,5,scenario:paddy_stem-2,hi,धान में तना छेदक कीट का प्रकोप है,0
+param,test-cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी अळ्या आहेत काय करावे?,cotton_pink,ranked,1,scenario:cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी बोंडअळी दिसत आहे,1
+param,test-cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी अळ्या आहेत काय करावे?,cotton_pink,ranked,2,scenario:cotton_pink-2,hi,कपास के टिंडों में गुलाबी सुंडी दिखाई दे रही है,1
+param,test-cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी अळ्या आहेत काय करावे?,cotton_pink,ranked,3,scenario:cotton_pink-4,mr,कापसाची बोंडे गुलाबी अळीमुळे खराब होत आहेत,1
+param,test-cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी अळ्या आहेत काय करावे?,cotton_pink,ranked,4,scenario:cotton_pink-3,en,Cotton bolls are damaged by pink bollworm,1
+param,test-cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी अळ्या आहेत काय करावे?,cotton_pink,ranked,5,scenario:cotton_pink-0,en,Pink bollworm larvae found inside cotton bolls,1
+param,test-cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी अळ्या आहेत काय करावे?,cotton_pink,cross_ranked,1,scenario:cotton_pink-2,hi,कपास के टिंडों में गुलाबी सुंडी दिखाई दे रही है,1
+param,test-cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी अळ्या आहेत काय करावे?,cotton_pink,cross_ranked,2,scenario:cotton_pink-3,en,Cotton bolls are damaged by pink bollworm,1
+param,test-cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी अळ्या आहेत काय करावे?,cotton_pink,cross_ranked,3,scenario:cotton_pink-0,en,Pink bollworm larvae found inside cotton bolls,1
+param,test-cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी अळ्या आहेत काय करावे?,cotton_pink,cross_ranked,4,scenario:cotton_pink-5,hi,गुलाबी सुंडी कपास की फसल को नुकसान पहुँचा रही है,1
+param,test-cotton_pink-1,mr,कापसाच्या बोंडात गुलाबी अळ्या आहेत काय करावे?,cotton_pink,cross_ranked,5,scenario:paddy_stem-5,hi,धान की बालियाँ तना छेदक से सूख रही हैं,0
+param,test-cotton_pink-2,hi,कपास में गुलाबी इल्ली का प्रकोप है,cotton_pink,ranked,1,scenario:cotton_pink-5,hi,गुलाबी सुंडी कपास की फसल को नुकसान पहुँचा रही है,1
+param,test-cotton_pink-2,hi,कपास में गुलाबी इल्ली का प्रकोप है,cotton_pink,ranked,2,scenario:cotton_pink-3,en,Cotton bolls are damaged by pink bollworm,1
+param,test-cotton_pink-2,hi,कपास में गुलाबी इल्ली का प्रकोप है,cotton_pink,ranked,3,scenario:paddy_stem-2,hi,धान में तना छेदक कीट का प्रकोप है,0
+param,test-cotton_pink-2,hi,कपास में गुलाबी इल्ली का प्रकोप है,cotton_pink,ranked,4,scenario:cotton_pink-4,mr,कापसाची बोंडे गुलाबी अळीमुळे खराब होत आहेत,1
+param,test-cotton_pink-2,hi,कपास में गुलाबी इल्ली का प्रकोप है,cotton_pink,ranked,5,scenario:cotton_pink-0,en,Pink bollworm larvae found inside cotton bolls,1
+param,test-cotton_pink-2,hi,कपास में गुलाबी इल्ली का प्रकोप है,cotton_pink,cross_ranked,1,scenario:cotton_pink-3,en,Cotton bolls are damaged by pink bollworm,1
+param,test-cotton_pink-2,hi,कपास में गुलाबी इल्ली का प्रकोप है,cotton_pink,cross_ranked,2,scenario:cotton_pink-4,mr,कापसाची बोंडे गुलाबी अळीमुळे खराब होत आहेत,1
+param,test-cotton_pink-2,hi,कपास में गुलाबी इल्ली का प्रकोप है,cotton_pink,cross_ranked,3,scenario:cotton_pink-0,en,Pink bollworm larvae found inside cotton bolls,1
+param,test-cotton_pink-2,hi,कपास में गुलाबी इल्ली का प्रकोप है,cotton_pink,cross_ranked,4,scenario:paddy_stem-3,en,Paddy shoots drying from stem borer infestation,0
+param,test-cotton_pink-2,hi,कपास में गुलाबी इल्ली का प्रकोप है,cotton_pink,cross_ranked,5,scenario:paddy_stem-0,en,Rice stem borer causing dead hearts in paddy,0
+param,test-cotton_water-0,en,No water for irrigating the cotton field,cotton_water,ranked,1,scenario:cotton_water-5,hi,कपास के खेत की मिट्टी सूखी है पानी की कमी है,1
+param,test-cotton_water-0,en,No water for irrigating the cotton field,cotton_water,ranked,2,scenario:cotton_water-2,hi,सिंचाई नहीं मिलने से कपास के पौधे मुरझा रहे हैं,1
+param,test-cotton_water-0,en,No water for irrigating the cotton field,cotton_water,ranked,3,scenario:cotton_water-3,en,Dry soil and insufficient water for cotton,1
+param,test-cotton_water-0,en,No water for irrigating the cotton field,cotton_water,ranked,4,scenario:cotton_water-0,en,Cotton plants wilting due to lack of irrigation,1
+param,test-cotton_water-0,en,No water for irrigating the cotton field,cotton_water,ranked,5,scenario:cotton_water-1,mr,पाणी मिळत नसल्याने कापसाची झाडे कोमेजत आहेत,1
+param,test-cotton_water-0,en,No water for irrigating the cotton field,cotton_water,cross_ranked,1,scenario:cotton_water-5,hi,कपास के खेत की मिट्टी सूखी है पानी की कमी है,1
+param,test-cotton_water-0,en,No water for irrigating the cotton field,cotton_water,cross_ranked,2,scenario:cotton_water-2,hi,सिंचाई नहीं मिलने से कपास के पौधे मुरझा रहे हैं,1
+param,test-cotton_water-0,en,No water for irrigating the cotton field,cotton_water,cross_ranked,3,scenario:cotton_water-1,mr,पाणी मिळत नसल्याने कापसाची झाडे कोमेजत आहेत,1
+param,test-cotton_water-0,en,No water for irrigating the cotton field,cotton_water,cross_ranked,4,scenario:cotton_water-4,mr,कापसाला पाणी कमी पडत आहे,1
+param,test-cotton_water-0,en,No water for irrigating the cotton field,cotton_water,cross_ranked,5,scenario:paddy_flood-2,hi,भारी बारिश से धान का खेत जलमग्न हो गया,0
+param,test-cotton_water-1,mr,कापूस पाण्याअभावी सुकत आहे,cotton_water,ranked,1,scenario:cotton_water-4,mr,कापसाला पाणी कमी पडत आहे,1
+param,test-cotton_water-1,mr,कापूस पाण्याअभावी सुकत आहे,cotton_water,ranked,2,scenario:cotton_water-1,mr,पाणी मिळत नसल्याने कापसाची झाडे कोमेजत आहेत,1
+param,test-cotton_water-1,mr,कापूस पाण्याअभावी सुकत आहे,cotton_water,ranked,3,scenario:cotton_pink-4,mr,कापसाची बोंडे गुलाबी अळीमुळे खराब होत आहेत,0
+param,test-cotton_water-1,mr,कापूस पाण्याअभावी सुकत आहे,cotton_water,ranked,4,scenario:cotton_water-5,hi,कपास के खेत की मिट्टी सूखी है पानी की कमी है,1
+param,test-cotton_water-1,mr,कापूस पाण्याअभावी सुकत आहे,cotton_water,ranked,5,scenario:onion_rot-1,mr,साठवणुकीत कांदा कुजत आहे,0
+param,test-cotton_water-1,mr,कापूस पाण्याअभावी सुकत आहे,cotton_water,cross_ranked,1,scenario:cotton_water-5,hi,कपास के खेत की मिट्टी सूखी है पानी की कमी है,1
+param,test-cotton_water-1,mr,कापूस पाण्याअभावी सुकत आहे,cotton_water,cross_ranked,2,scenario:cotton_water-2,hi,सिंचाई नहीं मिलने से कपास के पौधे मुरझा रहे हैं,1
+param,test-cotton_water-1,mr,कापूस पाण्याअभावी सुकत आहे,cotton_water,cross_ranked,3,scenario:cotton_water-3,en,Dry soil and insufficient water for cotton,1
+param,test-cotton_water-1,mr,कापूस पाण्याअभावी सुकत आहे,cotton_water,cross_ranked,4,scenario:paddy_stem-5,hi,धान की बालियाँ तना छेदक से सूख रही हैं,0
+param,test-cotton_water-1,mr,कापूस पाण्याअभावी सुकत आहे,cotton_water,cross_ranked,5,scenario:paddy_stem-4,or,ଧାନ କାଣ୍ଡରେ ପୋକ ଯୋଗୁଁ ଗଛ ଶୁଖୁଛି,0
+param,test-cotton_water-2,hi,कपास की फसल को सिंचाई का पानी नहीं मिल रहा,cotton_water,ranked,1,scenario:cotton_water-5,hi,कपास के खेत की मिट्टी सूखी है पानी की कमी है,1
+param,test-cotton_water-2,hi,कपास की फसल को सिंचाई का पानी नहीं मिल रहा,cotton_water,ranked,2,scenario:cotton_water-2,hi,सिंचाई नहीं मिलने से कपास के पौधे मुरझा रहे हैं,1
+param,test-cotton_water-2,hi,कपास की फसल को सिंचाई का पानी नहीं मिल रहा,cotton_water,ranked,3,scenario:cotton_water-0,en,Cotton plants wilting due to lack of irrigation,1
+param,test-cotton_water-2,hi,कपास की फसल को सिंचाई का पानी नहीं मिल रहा,cotton_water,ranked,4,scenario:cotton_water-1,mr,पाणी मिळत नसल्याने कापसाची झाडे कोमेजत आहेत,1
+param,test-cotton_water-2,hi,कपास की फसल को सिंचाई का पानी नहीं मिल रहा,cotton_water,ranked,5,scenario:cotton_water-3,en,Dry soil and insufficient water for cotton,1
+param,test-cotton_water-2,hi,कपास की फसल को सिंचाई का पानी नहीं मिल रहा,cotton_water,cross_ranked,1,scenario:cotton_water-0,en,Cotton plants wilting due to lack of irrigation,1
+param,test-cotton_water-2,hi,कपास की फसल को सिंचाई का पानी नहीं मिल रहा,cotton_water,cross_ranked,2,scenario:cotton_water-1,mr,पाणी मिळत नसल्याने कापसाची झाडे कोमेजत आहेत,1
+param,test-cotton_water-2,hi,कपास की फसल को सिंचाई का पानी नहीं मिल रहा,cotton_water,cross_ranked,3,scenario:cotton_water-3,en,Dry soil and insufficient water for cotton,1
+param,test-cotton_water-2,hi,कपास की फसल को सिंचाई का पानी नहीं मिल रहा,cotton_water,cross_ranked,4,scenario:cotton_water-4,mr,कापसाला पाणी कमी पडत आहे,1
+param,test-cotton_water-2,hi,कपास की फसल को सिंचाई का पानी नहीं मिल रहा,cotton_water,cross_ranked,5,scenario:paddy_stem-4,or,ଧାନ କାଣ୍ଡରେ ପୋକ ଯୋଗୁଁ ଗଛ ଶୁଖୁଛି,0
+param,test-paddy_stem-0,en,Stem borer attacking my rice plants,paddy_stem,ranked,1,scenario:paddy_stem-0,en,Rice stem borer causing dead hearts in paddy,1
+param,test-paddy_stem-0,en,Stem borer attacking my rice plants,paddy_stem,ranked,2,scenario:paddy_stem-2,hi,धान में तना छेदक कीट का प्रकोप है,1
+param,test-paddy_stem-0,en,Stem borer attacking my rice plants,paddy_stem,ranked,3,scenario:maize_army-5,hi,मक्के के पौधे में सैनिक कीट का हमला,0
+param,test-paddy_stem-0,en,Stem borer attacking my rice plants,paddy_stem,ranked,4,scenario:paddy_stem-3,en,Paddy shoots drying from stem borer infestation,1
+param,test-paddy_stem-0,en,Stem borer attacking my rice plants,paddy_stem,ranked,5,scenario:paddy_stem-1,or,ଧାନ ଗଛର କାଣ୍ଡ ବିନ୍ଧା ପୋକ ଲାଗିଛି,1
+param,test-paddy_stem-0,en,Stem borer attacking my rice plants,paddy_stem,cross_ranked,1,scenario:paddy_stem-2,hi,धान में तना छेदक कीट का प्रकोप है,1
+param,test-paddy_stem-0,en,Stem borer attacking my rice plants,paddy_stem,cross_ranked,2,scenario:maize_army-5,hi,मक्के के पौधे में सैनिक कीट का हमला,0
+param,test-paddy_stem-0,en,Stem borer attacking my rice plants,paddy_stem,cross_ranked,3,scenario:paddy_stem-1,or,ଧାନ ଗଛର କାଣ୍ଡ ବିନ୍ଧା ପୋକ ଲାଗିଛି,1
+param,test-paddy_stem-0,en,Stem borer attacking my rice plants,paddy_stem,cross_ranked,4,scenario:cotton_pink-5,hi,गुलाबी सुंडी कपास की फसल को नुकसान पहुँचा रही है,0
+param,test-paddy_stem-0,en,Stem borer attacking my rice plants,paddy_stem,cross_ranked,5,scenario:maize_army-2,hi,मक्का में फॉल आर्मीवर्म पत्तियाँ खा रहा है,0
+param,test-paddy_stem-1,or,ଧାନରେ କାଣ୍ଡ ବିନ୍ଧା ପୋକର ସମସ୍ୟା,paddy_stem,ranked,1,scenario:paddy_stem-2,hi,धान में तना छेदक कीट का प्रकोप है,1
+param,test-paddy_stem-1,or,ଧାନରେ କାଣ୍ଡ ବିନ୍ଧା ପୋକର ସମସ୍ୟା,paddy_stem,ranked,2,scenario:paddy_stem-1,or,ଧାନ ଗଛର କାଣ୍ଡ ବିନ୍ଧା ପୋକ ଲାଗିଛି,1
+param,test-paddy_stem-1,or,ଧାନରେ କାଣ୍ଡ ବିନ୍ଧା ପୋକର ସମସ୍ୟା,paddy_stem,ranked,3,scenario:paddy_stem-4,or,ଧାନ କାଣ୍ଡରେ ପୋକ ଯୋଗୁଁ ଗଛ ଶୁଖୁଛି,1
+param,test-paddy_stem-1,or,ଧାନରେ କାଣ୍ଡ ବିନ୍ଧା ପୋକର ସମସ୍ୟା,paddy_stem,ranked,4,scenario:paddy_stem-5,hi,धान की बालियाँ तना छेदक से सूख रही हैं,1
+param,test-paddy_stem-1,or,ଧାନରେ କାଣ୍ଡ ବିନ୍ଧା ପୋକର ସମସ୍ୟା,paddy_stem,ranked,5,scenario:paddy_stem-3,en,Paddy shoots drying from stem borer infestation,1
+param,test-paddy_stem-1,or,ଧାନରେ କାଣ୍ଡ ବିନ୍ଧା ପୋକର ସମସ୍ୟା,paddy_stem,cross_ranked,1,scenario:paddy_stem-2,hi,धान में तना छेदक कीट का प्रकोप है,1
+param,test-paddy_stem-1,or,ଧାନରେ କାଣ୍ଡ ବିନ୍ଧା ପୋକର ସମସ୍ୟା,paddy_stem,cross_ranked,2,scenario:paddy_stem-5,hi,धान की बालियाँ तना छेदक से सूख रही हैं,1
+param,test-paddy_stem-1,or,ଧାନରେ କାଣ୍ଡ ବିନ୍ଧା ପୋକର ସମସ୍ୟା,paddy_stem,cross_ranked,3,scenario:paddy_stem-3,en,Paddy shoots drying from stem borer infestation,1
+param,test-paddy_stem-1,or,ଧାନରେ କାଣ୍ଡ ବିନ୍ଧା ପୋକର ସମସ୍ୟା,paddy_stem,cross_ranked,4,scenario:cotton_pink-5,hi,गुलाबी सुंडी कपास की फसल को नुकसान पहुँचा रही है,0
+param,test-paddy_stem-1,or,ଧାନରେ କାଣ୍ଡ ବିନ୍ଧା ପୋକର ସମସ୍ୟା,paddy_stem,cross_ranked,5,scenario:paddy_stem-0,en,Rice stem borer causing dead hearts in paddy,1
+param,test-paddy_stem-2,hi,धान के तने में छेद करने वाला कीड़ा,paddy_stem,ranked,1,scenario:paddy_stem-2,hi,धान में तना छेदक कीट का प्रकोप है,1
+param,test-paddy_stem-2,hi,धान के तने में छेद करने वाला कीड़ा,paddy_stem,ranked,2,scenario:paddy_stem-5,hi,धान की बालियाँ तना छेदक से सूख रही हैं,1
+param,test-paddy_stem-2,hi,धान के तने में छेद करने वाला कीड़ा,paddy_stem,ranked,3,scenario:maize_army-5,hi,मक्के के पौधे में सैनिक कीट का हमला,0
+param,test-paddy_stem-2,hi,धान के तने में छेद करने वाला कीड़ा,paddy_stem,ranked,4,scenario:maize_army-2,hi,मक्का में फॉल आर्मीवर्म पत्तियाँ खा रहा है,0
+param,test-paddy_stem-2,hi,धान के तने में छेद करने वाला कीड़ा,paddy_stem,ranked,5,scenario:paddy_stem-3,en,Paddy shoots drying from stem borer infestation,1
+param,test-paddy_stem-2,hi,धान के तने में छेद करने वाला कीड़ा,paddy_stem,cross_ranked,1,scenario:paddy_stem-3,en,Paddy shoots drying from stem borer infestation,1
+param,test-paddy_stem-2,hi,धान के तने में छेद करने वाला कीड़ा,paddy_stem,cross_ranked,2,scenario:maize_army-3,en,Maize leaves full of holes from fall armyworm,0
+param,test-paddy_stem-2,hi,धान के तने में छेद करने वाला कीड़ा,paddy_stem,cross_ranked,3,scenario:paddy_stem-1,or,ଧାନ ଗଛର କାଣ୍ଡ ବିନ୍ଧା ପୋକ ଲାଗିଛି,1
+param,test-paddy_stem-2,hi,धान के तने में छेद करने वाला कीड़ा,paddy_stem,cross_ranked,4,scenario:paddy_stem-0,en,Rice stem borer causing dead hearts in paddy,1
+param,test-paddy_stem-2,hi,धान के तने में छेद करने वाला कीड़ा,paddy_stem,cross_ranked,5,scenario:paddy_stem-4,or,ଧାନ କାଣ୍ଡରେ ପୋକ ଯୋଗୁଁ ଗଛ ଶୁଖୁଛି,1
+param,test-paddy_flood-0,en,Rice fields underwater following intense rainfall,paddy_flood,ranked,1,scenario:paddy_flood-0,en,Floodwater submerged the paddy field after heavy rain,1
+param,test-paddy_flood-0,en,Rice fields underwater following intense rainfall,paddy_flood,ranked,2,scenario:paddy_flood-2,hi,भारी बारिश से धान का खेत जलमग्न हो गया,1
+param,test-paddy_flood-0,en,Rice fields underwater following intense rainfall,paddy_flood,ranked,3,scenario:paddy_flood-4,or,ଧାନ ଜମିରେ ବନ୍ୟା ପାଣି ଜମିଛି,1
+param,test-paddy_flood-0,en,Rice fields underwater following intense rainfall,paddy_flood,ranked,4,scenario:paddy_flood-1,or,ପ୍ରବଳ ବର୍ଷାରେ ଧାନ ଜମି ବୁଡ଼ିଯାଇଛି,1
+param,test-paddy_flood-0,en,Rice fields underwater following intense rainfall,paddy_flood,ranked,5,scenario:paddy_flood-5,hi,बाढ़ का पानी धान की फसल में भर गया,1
+param,test-paddy_flood-0,en,Rice fields underwater following intense rainfall,paddy_flood,cross_ranked,1,scenario:paddy_flood-2,hi,भारी बारिश से धान का खेत जलमग्न हो गया,1
+param,test-paddy_flood-0,en,Rice fields underwater following intense rainfall,paddy_flood,cross_ranked,2,scenario:paddy_flood-4,or,ଧାନ ଜମିରେ ବନ୍ୟା ପାଣି ଜମିଛି,1
+param,test-paddy_flood-0,en,Rice fields underwater following intense rainfall,paddy_flood,cross_ranked,3,scenario:paddy_flood-1,or,ପ୍ରବଳ ବର୍ଷାରେ ଧାନ ଜମି ବୁଡ଼ିଯାଇଛି,1
+param,test-paddy_flood-0,en,Rice fields underwater following intense rainfall,paddy_flood,cross_ranked,4,scenario:paddy_flood-5,hi,बाढ़ का पानी धान की फसल में भर गया,1
+param,test-paddy_flood-0,en,Rice fields underwater following intense rainfall,paddy_flood,cross_ranked,5,scenario:cotton_water-5,hi,कपास के खेत की मिट्टी सूखी है पानी की कमी है,0
+param,test-paddy_flood-1,or,ବନ୍ୟାରେ ଧାନ ଗଛ ପାଣିରେ ବୁଡ଼ିଛି,paddy_flood,ranked,1,scenario:paddy_flood-5,hi,बाढ़ का पानी धान की फसल में भर गया,1
+param,test-paddy_flood-1,or,ବନ୍ୟାରେ ଧାନ ଗଛ ପାଣିରେ ବୁଡ଼ିଛି,paddy_flood,ranked,2,scenario:paddy_flood-4,or,ଧାନ ଜମିରେ ବନ୍ୟା ପାଣି ଜମିଛି,1
+param,test-paddy_flood-1,or,ବନ୍ୟାରେ ଧାନ ଗଛ ପାଣିରେ ବୁଡ଼ିଛି,paddy_flood,ranked,3,scenario:paddy_stem-1,or,ଧାନ ଗଛର କାଣ୍ଡ ବିନ୍ଧା ପୋକ ଲାଗିଛି,0
+param,test-paddy_flood-1,or,ବନ୍ୟାରେ ଧାନ ଗଛ ପାଣିରେ ବୁଡ଼ିଛି,paddy_flood,ranked,4,scenario:paddy_flood-2,hi,भारी बारिश से धान का खेत जलमग्न हो गया,1
+param,test-paddy_flood-1,or,ବନ୍ୟାରେ ଧାନ ଗଛ ପାଣିରେ ବୁଡ଼ିଛି,paddy_flood,ranked,5,scenario:paddy_flood-0,en,Floodwater submerged the paddy field after heavy rain,1
+param,test-paddy_flood-1,or,ବନ୍ୟାରେ ଧାନ ଗଛ ପାଣିରେ ବୁଡ଼ିଛି,paddy_flood,cross_ranked,1,scenario:paddy_flood-5,hi,बाढ़ का पानी धान की फसल में भर गया,1
+param,test-paddy_flood-1,or,ବନ୍ୟାରେ ଧାନ ଗଛ ପାଣିରେ ବୁଡ଼ିଛି,paddy_flood,cross_ranked,2,scenario:paddy_flood-2,hi,भारी बारिश से धान का खेत जलमग्न हो गया,1
+param,test-paddy_flood-1,or,ବନ୍ୟାରେ ଧାନ ଗଛ ପାଣିରେ ବୁଡ଼ିଛି,paddy_flood,cross_ranked,3,scenario:paddy_flood-0,en,Floodwater submerged the paddy field after heavy rain,1
+param,test-paddy_flood-1,or,ବନ୍ୟାରେ ଧାନ ଗଛ ପାଣିରେ ବୁଡ଼ିଛି,paddy_flood,cross_ranked,4,scenario:paddy_flood-3,en,Standing water damaging submerged rice seedlings,1
+param,test-paddy_flood-1,or,ବନ୍ୟାରେ ଧାନ ଗଛ ପାଣିରେ ବୁଡ଼ିଛି,paddy_flood,cross_ranked,5,scenario:cotton_water-1,mr,पाणी मिळत नसल्याने कापसाची झाडे कोमेजत आहेत,0
+param,test-paddy_flood-2,hi,बारिश के बाद धान के खेत में पानी भर गया,paddy_flood,ranked,1,scenario:paddy_flood-2,hi,भारी बारिश से धान का खेत जलमग्न हो गया,1
+param,test-paddy_flood-2,hi,बारिश के बाद धान के खेत में पानी भर गया,paddy_flood,ranked,2,scenario:paddy_flood-5,hi,बाढ़ का पानी धान की फसल में भर गया,1
+param,test-paddy_flood-2,hi,बारिश के बाद धान के खेत में पानी भर गया,paddy_flood,ranked,3,scenario:paddy_flood-0,en,Floodwater submerged the paddy field after heavy rain,1
+param,test-paddy_flood-2,hi,बारिश के बाद धान के खेत में पानी भर गया,paddy_flood,ranked,4,scenario:paddy_flood-4,or,ଧାନ ଜମିରେ ବନ୍ୟା ପାଣି ଜମିଛି,1
+param,test-paddy_flood-2,hi,बारिश के बाद धान के खेत में पानी भर गया,paddy_flood,ranked,5,scenario:paddy_flood-1,or,ପ୍ରବଳ ବର୍ଷାରେ ଧାନ ଜମି ବୁଡ଼ିଯାଇଛି,1
+param,test-paddy_flood-2,hi,बारिश के बाद धान के खेत में पानी भर गया,paddy_flood,cross_ranked,1,scenario:paddy_flood-0,en,Floodwater submerged the paddy field after heavy rain,1
+param,test-paddy_flood-2,hi,बारिश के बाद धान के खेत में पानी भर गया,paddy_flood,cross_ranked,2,scenario:paddy_flood-4,or,ଧାନ ଜମିରେ ବନ୍ୟା ପାଣି ଜମିଛି,1
+param,test-paddy_flood-2,hi,बारिश के बाद धान के खेत में पानी भर गया,paddy_flood,cross_ranked,3,scenario:paddy_flood-1,or,ପ୍ରବଳ ବର୍ଷାରେ ଧାନ ଜମି ବୁଡ଼ିଯାଇଛି,1
+param,test-paddy_flood-2,hi,बारिश के बाद धान के खेत में पानी भर गया,paddy_flood,cross_ranked,4,scenario:paddy_flood-3,en,Standing water damaging submerged rice seedlings,1
+param,test-paddy_flood-2,hi,बारिश के बाद धान के खेत में पानी भर गया,paddy_flood,cross_ranked,5,scenario:paddy_stem-1,or,ଧାନ ଗଛର କାଣ୍ଡ ବିନ୍ଧା ପୋକ ଲାଗିଛି,0
+param,test-onion_price-0,en,Wholesale onion rates have dropped sharply,onion_price,ranked,1,scenario:onion_price-0,en,Onion selling price at local wholesale market is falling,1
+param,test-onion_price-0,en,Wholesale onion rates have dropped sharply,onion_price,ranked,2,scenario:onion_price-5,hi,प्याज बेचने पर बहुत कम दाम मिल रहे हैं,1
+param,test-onion_price-0,en,Wholesale onion rates have dropped sharply,onion_price,ranked,3,scenario:onion_price-3,en,Onion growers receiving low mandi prices,1
+param,test-onion_price-0,en,Wholesale onion rates have dropped sharply,onion_price,ranked,4,scenario:onion_price-1,mr,कांद्याला बाजारात कमी भाव मिळत आहे,1
+param,test-onion_price-0,en,Wholesale onion rates have dropped sharply,onion_price,ranked,5,scenario:onion_price-4,mr,कांद्याचा बाजारभाव घसरला आहे,1
+param,test-onion_price-0,en,Wholesale onion rates have dropped sharply,onion_price,cross_ranked,1,scenario:onion_price-5,hi,प्याज बेचने पर बहुत कम दाम मिल रहे हैं,1
+param,test-onion_price-0,en,Wholesale onion rates have dropped sharply,onion_price,cross_ranked,2,scenario:onion_price-1,mr,कांद्याला बाजारात कमी भाव मिळत आहे,1
+param,test-onion_price-0,en,Wholesale onion rates have dropped sharply,onion_price,cross_ranked,3,scenario:onion_price-4,mr,कांद्याचा बाजारभाव घसरला आहे,1
+param,test-onion_price-0,en,Wholesale onion rates have dropped sharply,onion_price,cross_ranked,4,scenario:onion_price-2,hi,मंडी में प्याज का भाव गिर रहा है,1
+param,test-onion_price-0,en,Wholesale onion rates have dropped sharply,onion_price,cross_ranked,5,scenario:onion_rot-4,mr,गोदामातील कांदे खराब होत आहेत,0
+param,test-onion_price-1,mr,कांद्याला योग्य बाजारभाव मिळत नाही,onion_price,ranked,1,scenario:onion_price-1,mr,कांद्याला बाजारात कमी भाव मिळत आहे,1
+param,test-onion_price-1,mr,कांद्याला योग्य बाजारभाव मिळत नाही,onion_price,ranked,2,scenario:onion_price-4,mr,कांद्याचा बाजारभाव घसरला आहे,1
+param,test-onion_price-1,mr,कांद्याला योग्य बाजारभाव मिळत नाही,onion_price,ranked,3,scenario:onion_price-5,hi,प्याज बेचने पर बहुत कम दाम मिल रहे हैं,1
+param,test-onion_price-1,mr,कांद्याला योग्य बाजारभाव मिळत नाही,onion_price,ranked,4,scenario:onion_price-3,en,Onion growers receiving low mandi prices,1
+param,test-onion_price-1,mr,कांद्याला योग्य बाजारभाव मिळत नाही,onion_price,ranked,5,scenario:maize_seed-2,hi,खरीदे हुए मक्का के बीज अंकुरित नहीं हुए,0
+param,test-onion_price-1,mr,कांद्याला योग्य बाजारभाव मिळत नाही,onion_price,cross_ranked,1,scenario:onion_price-5,hi,प्याज बेचने पर बहुत कम दाम मिल रहे हैं,1
+param,test-onion_price-1,mr,कांद्याला योग्य बाजारभाव मिळत नाही,onion_price,cross_ranked,2,scenario:onion_price-3,en,Onion growers receiving low mandi prices,1
+param,test-onion_price-1,mr,कांद्याला योग्य बाजारभाव मिळत नाही,onion_price,cross_ranked,3,scenario:maize_seed-2,hi,खरीदे हुए मक्का के बीज अंकुरित नहीं हुए,0
+param,test-onion_price-1,mr,कांद्याला योग्य बाजारभाव मिळत नाही,onion_price,cross_ranked,4,scenario:maize_seed-0,en,Purchased maize seeds failed to germinate,0
+param,test-onion_price-1,mr,कांद्याला योग्य बाजारभाव मिळत नाही,onion_price,cross_ranked,5,scenario:onion_price-2,hi,मंडी में प्याज का भाव गिर रहा है,1
+param,test-onion_price-2,hi,मंडी में प्याज के दाम बहुत कम हैं,onion_price,ranked,1,scenario:onion_price-5,hi,प्याज बेचने पर बहुत कम दाम मिल रहे हैं,1
+param,test-onion_price-2,hi,मंडी में प्याज के दाम बहुत कम हैं,onion_price,ranked,2,scenario:onion_price-2,hi,मंडी में प्याज का भाव गिर रहा है,1
+param,test-onion_price-2,hi,मंडी में प्याज के दाम बहुत कम हैं,onion_price,ranked,3,scenario:onion_price-0,en,Onion selling price at local wholesale market is falling,1
+param,test-onion_price-2,hi,मंडी में प्याज के दाम बहुत कम हैं,onion_price,ranked,4,scenario:onion_price-1,mr,कांद्याला बाजारात कमी भाव मिळत आहे,1
+param,test-onion_price-2,hi,मंडी में प्याज के दाम बहुत कम हैं,onion_price,ranked,5,scenario:onion_price-3,en,Onion growers receiving low mandi prices,1
+param,test-onion_price-2,hi,मंडी में प्याज के दाम बहुत कम हैं,onion_price,cross_ranked,1,scenario:onion_price-0,en,Onion selling price at local wholesale market is falling,1
+param,test-onion_price-2,hi,मंडी में प्याज के दाम बहुत कम हैं,onion_price,cross_ranked,2,scenario:onion_price-1,mr,कांद्याला बाजारात कमी भाव मिळत आहे,1
+param,test-onion_price-2,hi,मंडी में प्याज के दाम बहुत कम हैं,onion_price,cross_ranked,3,scenario:onion_price-3,en,Onion growers receiving low mandi prices,1
+param,test-onion_price-2,hi,मंडी में प्याज के दाम बहुत कम हैं,onion_price,cross_ranked,4,scenario:onion_rot-4,mr,गोदामातील कांदे खराब होत आहेत,0
+param,test-onion_price-2,hi,मंडी में प्याज के दाम बहुत कम हैं,onion_price,cross_ranked,5,scenario:onion_price-4,mr,कांद्याचा बाजारभाव घसरला आहे,1
+param,test-onion_rot-0,en,Rot damage in stored onion bulbs,onion_rot,ranked,1,scenario:onion_rot-3,en,Onions developing rot during storage,1
+param,test-onion_rot-0,en,Rot damage in stored onion bulbs,onion_rot,ranked,2,scenario:onion_rot-0,en,Stored onion bulbs rotting in the warehouse,1
+param,test-onion_rot-0,en,Rot damage in stored onion bulbs,onion_rot,ranked,3,scenario:onion_rot-5,hi,भंडारण के दौरान प्याज की गांठें सड़ रही हैं,1
+param,test-onion_rot-0,en,Rot damage in stored onion bulbs,onion_rot,ranked,4,scenario:onion_rot-2,hi,गोदाम में रखा प्याज सड़ रहा है,1
+param,test-onion_rot-0,en,Rot damage in stored onion bulbs,onion_rot,ranked,5,scenario:onion_rot-4,mr,गोदामातील कांदे खराब होत आहेत,1
+param,test-onion_rot-0,en,Rot damage in stored onion bulbs,onion_rot,cross_ranked,1,scenario:onion_rot-5,hi,भंडारण के दौरान प्याज की गांठें सड़ रही हैं,1
+param,test-onion_rot-0,en,Rot damage in stored onion bulbs,onion_rot,cross_ranked,2,scenario:onion_rot-2,hi,गोदाम में रखा प्याज सड़ रहा है,1
+param,test-onion_rot-0,en,Rot damage in stored onion bulbs,onion_rot,cross_ranked,3,scenario:onion_rot-4,mr,गोदामातील कांदे खराब होत आहेत,1
+param,test-onion_rot-0,en,Rot damage in stored onion bulbs,onion_rot,cross_ranked,4,scenario:cotton_pink-4,mr,कापसाची बोंडे गुलाबी अळीमुळे खराब होत आहेत,0
+param,test-onion_rot-0,en,Rot damage in stored onion bulbs,onion_rot,cross_ranked,5,scenario:paddy_stem-2,hi,धान में तना छेदक कीट का प्रकोप है,0
+param,test-onion_rot-1,mr,साठवलेले कांदे कुजायला लागले आहेत,onion_rot,ranked,1,scenario:onion_rot-1,mr,साठवणुकीत कांदा कुजत आहे,1
+param,test-onion_rot-1,mr,साठवलेले कांदे कुजायला लागले आहेत,onion_rot,ranked,2,scenario:onion_rot-5,hi,भंडारण के दौरान प्याज की गांठें सड़ रही हैं,1
+param,test-onion_rot-1,mr,साठवलेले कांदे कुजायला लागले आहेत,onion_rot,ranked,3,scenario:paddy_stem-5,hi,धान की बालियाँ तना छेदक से सूख रही हैं,0
+param,test-onion_rot-1,mr,साठवलेले कांदे कुजायला लागले आहेत,onion_rot,ranked,4,scenario:onion_rot-4,mr,गोदामातील कांदे खराब होत आहेत,1
+param,test-onion_rot-1,mr,साठवलेले कांदे कुजायला लागले आहेत,onion_rot,ranked,5,scenario:onion_rot-2,hi,गोदाम में रखा प्याज सड़ रहा है,1
+param,test-onion_rot-1,mr,साठवलेले कांदे कुजायला लागले आहेत,onion_rot,cross_ranked,1,scenario:onion_rot-5,hi,भंडारण के दौरान प्याज की गांठें सड़ रही हैं,1
+param,test-onion_rot-1,mr,साठवलेले कांदे कुजायला लागले आहेत,onion_rot,cross_ranked,2,scenario:paddy_stem-5,hi,धान की बालियाँ तना छेदक से सूख रही हैं,0
+param,test-onion_rot-1,mr,साठवलेले कांदे कुजायला लागले आहेत,onion_rot,cross_ranked,3,scenario:onion_rot-2,hi,गोदाम में रखा प्याज सड़ रहा है,1
+param,test-onion_rot-1,mr,साठवलेले कांदे कुजायला लागले आहेत,onion_rot,cross_ranked,4,scenario:paddy_stem-1,or,ଧାନ ଗଛର କାଣ୍ଡ ବିନ୍ଧା ପୋକ ଲାଗିଛି,0
+param,test-onion_rot-1,mr,साठवलेले कांदे कुजायला लागले आहेत,onion_rot,cross_ranked,5,scenario:onion_price-2,hi,मंडी में प्याज का भाव गिर रहा है,0
+param,test-onion_rot-2,hi,भंडार में प्याज खराब होकर सड़ रहा है,onion_rot,ranked,1,scenario:onion_rot-2,hi,गोदाम में रखा प्याज सड़ रहा है,1
+param,test-onion_rot-2,hi,भंडार में प्याज खराब होकर सड़ रहा है,onion_rot,ranked,2,scenario:onion_rot-4,mr,गोदामातील कांदे खराब होत आहेत,1
+param,test-onion_rot-2,hi,भंडार में प्याज खराब होकर सड़ रहा है,onion_rot,ranked,3,scenario:onion_rot-5,hi,भंडारण के दौरान प्याज की गांठें सड़ रही हैं,1
+param,test-onion_rot-2,hi,भंडार में प्याज खराब होकर सड़ रहा है,onion_rot,ranked,4,scenario:onion_price-2,hi,मंडी में प्याज का भाव गिर रहा है,0
+param,test-onion_rot-2,hi,भंडार में प्याज खराब होकर सड़ रहा है,onion_rot,ranked,5,scenario:onion_rot-0,en,Stored onion bulbs rotting in the warehouse,1
+param,test-onion_rot-2,hi,भंडार में प्याज खराब होकर सड़ रहा है,onion_rot,cross_ranked,1,scenario:onion_rot-4,mr,गोदामातील कांदे खराब होत आहेत,1
+param,test-onion_rot-2,hi,भंडार में प्याज खराब होकर सड़ रहा है,onion_rot,cross_ranked,2,scenario:onion_rot-0,en,Stored onion bulbs rotting in the warehouse,1
+param,test-onion_rot-2,hi,भंडार में प्याज खराब होकर सड़ रहा है,onion_rot,cross_ranked,3,scenario:onion_rot-3,en,Onions developing rot during storage,1
+param,test-onion_rot-2,hi,भंडार में प्याज खराब होकर सड़ रहा है,onion_rot,cross_ranked,4,scenario:onion_rot-1,mr,साठवणुकीत कांदा कुजत आहे,1
+param,test-onion_rot-2,hi,भंडार में प्याज खराब होकर सड़ रहा है,onion_rot,cross_ranked,5,scenario:onion_price-1,mr,कांद्याला बाजारात कमी भाव मिळत आहे,0
+param,test-maize_army-0,en,Armyworm infestation in the maize crop,maize_army,ranked,1,scenario:maize_army-3,en,Maize leaves full of holes from fall armyworm,1
+param,test-maize_army-0,en,Armyworm infestation in the maize crop,maize_army,ranked,2,scenario:maize_army-0,en,Fall armyworm eating maize leaves and whorls,1
+param,test-maize_army-0,en,Armyworm infestation in the maize crop,maize_army,ranked,3,scenario:maize_army-5,hi,मक्के के पौधे में सैनिक कीट का हमला,1
+param,test-maize_army-0,en,Armyworm infestation in the maize crop,maize_army,ranked,4,scenario:maize_army-2,hi,मक्का में फॉल आर्मीवर्म पत्तियाँ खा रहा है,1
+param,test-maize_army-0,en,Armyworm infestation in the maize crop,maize_army,ranked,5,scenario:maize_army-4,kn,ಮೆಕ್ಕೆಜೋಳದಲ್ಲಿ ಫಾಲ್ ಆರ್ಮಿವರ್ಮ್ ಕೀಟದ ಹಾವಳಿ,1
+param,test-maize_army-0,en,Armyworm infestation in the maize crop,maize_army,cross_ranked,1,scenario:maize_army-5,hi,मक्के के पौधे में सैनिक कीट का हमला,1
+param,test-maize_army-0,en,Armyworm infestation in the maize crop,maize_army,cross_ranked,2,scenario:maize_army-2,hi,मक्का में फॉल आर्मीवर्म पत्तियाँ खा रहा है,1
+param,test-maize_army-0,en,Armyworm infestation in the maize crop,maize_army,cross_ranked,3,scenario:maize_army-4,kn,ಮೆಕ್ಕೆಜೋಳದಲ್ಲಿ ಫಾಲ್ ಆರ್ಮಿವರ್ಮ್ ಕೀಟದ ಹಾವಳಿ,1
+param,test-maize_army-0,en,Armyworm infestation in the maize crop,maize_army,cross_ranked,4,scenario:paddy_stem-2,hi,धान में तना छेदक कीट का प्रकोप है,0
+param,test-maize_army-0,en,Armyworm infestation in the maize crop,maize_army,cross_ranked,5,scenario:maize_army-1,kn,ಮೆಕ್ಕೆಜೋಳದ ಸುಳಿಯಲ್ಲಿ ಸೈನಿಕ ಹುಳು ಎಲೆಗಳನ್ನು ತಿನ್ನುತ್ತಿದೆ,1
+param,test-maize_army-1,kn,ಮೆಕ್ಕೆಜೋಳಕ್ಕೆ ಸೈನಿಕ ಹುಳು ಕಾಟ,maize_army,ranked,1,scenario:maize_army-1,kn,ಮೆಕ್ಕೆಜೋಳದ ಸುಳಿಯಲ್ಲಿ ಸೈನಿಕ ಹುಳು ಎಲೆಗಳನ್ನು ತಿನ್ನುತ್ತಿದೆ,1
+param,test-maize_army-1,kn,ಮೆಕ್ಕೆಜೋಳಕ್ಕೆ ಸೈನಿಕ ಹುಳು ಕಾಟ,maize_army,ranked,2,scenario:maize_army-5,hi,मक्के के पौधे में सैनिक कीट का हमला,1
+param,test-maize_army-1,kn,ಮೆಕ್ಕೆಜೋಳಕ್ಕೆ ಸೈನಿಕ ಹುಳು ಕಾಟ,maize_army,ranked,3,scenario:maize_army-4,kn,ಮೆಕ್ಕೆಜೋಳದಲ್ಲಿ ಫಾಲ್ ಆರ್ಮಿವರ್ಮ್ ಕೀಟದ ಹಾವಳಿ,1
+param,test-maize_army-1,kn,ಮೆಕ್ಕೆಜೋಳಕ್ಕೆ ಸೈನಿಕ ಹುಳು ಕಾಟ,maize_army,ranked,4,scenario:maize_army-2,hi,मक्का में फॉल आर्मीवर्म पत्तियाँ खा रहा है,1
+param,test-maize_army-1,kn,ಮೆಕ್ಕೆಜೋಳಕ್ಕೆ ಸೈನಿಕ ಹುಳು ಕಾಟ,maize_army,ranked,5,scenario:paddy_stem-2,hi,धान में तना छेदक कीट का प्रकोप है,0
+param,test-maize_army-1,kn,ಮೆಕ್ಕೆಜೋಳಕ್ಕೆ ಸೈನಿಕ ಹುಳು ಕಾಟ,maize_army,cross_ranked,1,scenario:maize_army-5,hi,मक्के के पौधे में सैनिक कीट का हमला,1
+param,test-maize_army-1,kn,ಮೆಕ್ಕೆಜೋಳಕ್ಕೆ ಸೈನಿಕ ಹುಳು ಕಾಟ,maize_army,cross_ranked,2,scenario:maize_army-2,hi,मक्का में फॉल आर्मीवर्म पत्तियाँ खा रहा है,1
+param,test-maize_army-1,kn,ಮೆಕ್ಕೆಜೋಳಕ್ಕೆ ಸೈನಿಕ ಹುಳು ಕಾಟ,maize_army,cross_ranked,3,scenario:paddy_stem-2,hi,धान में तना छेदक कीट का प्रकोप है,0
+param,test-maize_army-1,kn,ಮೆಕ್ಕೆಜೋಳಕ್ಕೆ ಸೈನಿಕ ಹುಳು ಕಾಟ,maize_army,cross_ranked,4,scenario:maize_army-3,en,Maize leaves full of holes from fall armyworm,1
+param,test-maize_army-1,kn,ಮೆಕ್ಕೆಜೋಳಕ್ಕೆ ಸೈನಿಕ ಹುಳು ಕಾಟ,maize_army,cross_ranked,5,scenario:cotton_pink-5,hi,गुलाबी सुंडी कपास की फसल को नुकसान पहुँचा रही है,0
+param,test-maize_army-2,hi,मक्का में फॉल आर्मीवर्म का प्रकोप,maize_army,ranked,1,scenario:maize_army-4,kn,ಮೆಕ್ಕೆಜೋಳದಲ್ಲಿ ಫಾಲ್ ಆರ್ಮಿವರ್ಮ್ ಕೀಟದ ಹಾವಳಿ,1
+param,test-maize_army-2,hi,मक्का में फॉल आर्मीवर्म का प्रकोप,maize_army,ranked,2,scenario:maize_army-2,hi,मक्का में फॉल आर्मीवर्म पत्तियाँ खा रहा है,1
+param,test-maize_army-2,hi,मक्का में फॉल आर्मीवर्म का प्रकोप,maize_army,ranked,3,scenario:maize_army-5,hi,मक्के के पौधे में सैनिक कीट का हमला,1
+param,test-maize_army-2,hi,मक्का में फॉल आर्मीवर्म का प्रकोप,maize_army,ranked,4,scenario:paddy_stem-2,hi,धान में तना छेदक कीट का प्रकोप है,0
+param,test-maize_army-2,hi,मक्का में फॉल आर्मीवर्म का प्रकोप,maize_army,ranked,5,scenario:maize_army-3,en,Maize leaves full of holes from fall armyworm,1
+param,test-maize_army-2,hi,मक्का में फॉल आर्मीवर्म का प्रकोप,maize_army,cross_ranked,1,scenario:maize_army-4,kn,ಮೆಕ್ಕೆಜೋಳದಲ್ಲಿ ಫಾಲ್ ಆರ್ಮಿವರ್ಮ್ ಕೀಟದ ಹಾವಳಿ,1
+param,test-maize_army-2,hi,मक्का में फॉल आर्मीवर्म का प्रकोप,maize_army,cross_ranked,2,scenario:maize_army-3,en,Maize leaves full of holes from fall armyworm,1
+param,test-maize_army-2,hi,मक्का में फॉल आर्मीवर्म का प्रकोप,maize_army,cross_ranked,3,scenario:maize_army-0,en,Fall armyworm eating maize leaves and whorls,1
+param,test-maize_army-2,hi,मक्का में फॉल आर्मीवर्म का प्रकोप,maize_army,cross_ranked,4,scenario:paddy_stem-0,en,Rice stem borer causing dead hearts in paddy,0
+param,test-maize_army-2,hi,मक्का में फॉल आर्मीवर्म का प्रकोप,maize_army,cross_ranked,5,scenario:maize_army-1,kn,ಮೆಕ್ಕೆಜೋಳದ ಸುಳಿಯಲ್ಲಿ ಸೈನಿಕ ಹುಳು ಎಲೆಗಳನ್ನು ತಿನ್ನುತ್ತಿದೆ,1
+param,test-maize_seed-0,en,Maize seed germination failure after sowing,maize_seed,ranked,1,scenario:maize_seed-3,en,Poor emergence from newly planted maize seed,1
+param,test-maize_seed-0,en,Maize seed germination failure after sowing,maize_seed,ranked,2,scenario:maize_seed-5,hi,मक्का की बुवाई के बाद बीज नहीं उगे,1
+param,test-maize_seed-0,en,Maize seed germination failure after sowing,maize_seed,ranked,3,scenario:maize_seed-0,en,Purchased maize seeds failed to germinate,1
+param,test-maize_seed-0,en,Maize seed germination failure after sowing,maize_seed,ranked,4,scenario:maize_seed-4,kn,ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆ ಕಡಿಮೆಯಾಗಿದೆ,1
+param,test-maize_seed-0,en,Maize seed germination failure after sowing,maize_seed,ranked,5,scenario:maize_seed-1,kn,ಖರೀದಿಸಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜಗಳು ಮೊಳಕೆಯೊಡೆಯುತ್ತಿಲ್ಲ,1
+param,test-maize_seed-0,en,Maize seed germination failure after sowing,maize_seed,cross_ranked,1,scenario:maize_seed-5,hi,मक्का की बुवाई के बाद बीज नहीं उगे,1
+param,test-maize_seed-0,en,Maize seed germination failure after sowing,maize_seed,cross_ranked,2,scenario:maize_seed-4,kn,ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆ ಕಡಿಮೆಯಾಗಿದೆ,1
+param,test-maize_seed-0,en,Maize seed germination failure after sowing,maize_seed,cross_ranked,3,scenario:maize_seed-1,kn,ಖರೀದಿಸಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜಗಳು ಮೊಳಕೆಯೊಡೆಯುತ್ತಿಲ್ಲ,1
+param,test-maize_seed-0,en,Maize seed germination failure after sowing,maize_seed,cross_ranked,4,scenario:maize_seed-2,hi,खरीदे हुए मक्का के बीज अंकुरित नहीं हुए,1
+param,test-maize_seed-0,en,Maize seed germination failure after sowing,maize_seed,cross_ranked,5,scenario:cotton_water-2,hi,सिंचाई नहीं मिलने से कपास के पौधे मुरझा रहे हैं,0
+param,test-maize_seed-1,kn,ಬಿತ್ತಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆಯಾಗಿಲ್ಲ,maize_seed,ranked,1,scenario:maize_seed-1,kn,ಖರೀದಿಸಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜಗಳು ಮೊಳಕೆಯೊಡೆಯುತ್ತಿಲ್ಲ,1
+param,test-maize_seed-1,kn,ಬಿತ್ತಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆಯಾಗಿಲ್ಲ,maize_seed,ranked,2,scenario:maize_seed-5,hi,मक्का की बुवाई के बाद बीज नहीं उगे,1
+param,test-maize_seed-1,kn,ಬಿತ್ತಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆಯಾಗಿಲ್ಲ,maize_seed,ranked,3,scenario:maize_seed-2,hi,खरीदे हुए मक्का के बीज अंकुरित नहीं हुए,1
+param,test-maize_seed-1,kn,ಬಿತ್ತಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆಯಾಗಿಲ್ಲ,maize_seed,ranked,4,scenario:maize_seed-4,kn,ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆ ಕಡಿಮೆಯಾಗಿದೆ,1
+param,test-maize_seed-1,kn,ಬಿತ್ತಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆಯಾಗಿಲ್ಲ,maize_seed,ranked,5,scenario:maize_seed-0,en,Purchased maize seeds failed to germinate,1
+param,test-maize_seed-1,kn,ಬಿತ್ತಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆಯಾಗಿಲ್ಲ,maize_seed,cross_ranked,1,scenario:maize_seed-5,hi,मक्का की बुवाई के बाद बीज नहीं उगे,1
+param,test-maize_seed-1,kn,ಬಿತ್ತಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆಯಾಗಿಲ್ಲ,maize_seed,cross_ranked,2,scenario:maize_seed-2,hi,खरीदे हुए मक्का के बीज अंकुरित नहीं हुए,1
+param,test-maize_seed-1,kn,ಬಿತ್ತಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆಯಾಗಿಲ್ಲ,maize_seed,cross_ranked,3,scenario:maize_seed-0,en,Purchased maize seeds failed to germinate,1
+param,test-maize_seed-1,kn,ಬಿತ್ತಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆಯಾಗಿಲ್ಲ,maize_seed,cross_ranked,4,scenario:maize_seed-3,en,Poor emergence from newly planted maize seed,1
+param,test-maize_seed-1,kn,ಬಿತ್ತಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆಯಾಗಿಲ್ಲ,maize_seed,cross_ranked,5,scenario:cotton_water-2,hi,सिंचाई नहीं मिलने से कपास के पौधे मुरझा रहे हैं,0
+param,test-maize_seed-2,hi,मक्का के बीजों का अंकुरण नहीं हो रहा,maize_seed,ranked,1,scenario:maize_seed-5,hi,मक्का की बुवाई के बाद बीज नहीं उगे,1
+param,test-maize_seed-2,hi,मक्का के बीजों का अंकुरण नहीं हो रहा,maize_seed,ranked,2,scenario:maize_seed-1,kn,ಖರೀದಿಸಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜಗಳು ಮೊಳಕೆಯೊಡೆಯುತ್ತಿಲ್ಲ,1
+param,test-maize_seed-2,hi,मक्का के बीजों का अंकुरण नहीं हो रहा,maize_seed,ranked,3,scenario:maize_seed-4,kn,ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆ ಕಡಿಮೆಯಾಗಿದೆ,1
+param,test-maize_seed-2,hi,मक्का के बीजों का अंकुरण नहीं हो रहा,maize_seed,ranked,4,scenario:maize_seed-2,hi,खरीदे हुए मक्का के बीज अंकुरित नहीं हुए,1
+param,test-maize_seed-2,hi,मक्का के बीजों का अंकुरण नहीं हो रहा,maize_seed,ranked,5,scenario:maize_seed-0,en,Purchased maize seeds failed to germinate,1
+param,test-maize_seed-2,hi,मक्का के बीजों का अंकुरण नहीं हो रहा,maize_seed,cross_ranked,1,scenario:maize_seed-1,kn,ಖರೀದಿಸಿದ ಮೆಕ್ಕೆಜೋಳದ ಬೀಜಗಳು ಮೊಳಕೆಯೊಡೆಯುತ್ತಿಲ್ಲ,1
+param,test-maize_seed-2,hi,मक्का के बीजों का अंकुरण नहीं हो रहा,maize_seed,cross_ranked,2,scenario:maize_seed-4,kn,ಮೆಕ್ಕೆಜೋಳದ ಬೀಜ ಮೊಳಕೆ ಕಡಿಮೆಯಾಗಿದೆ,1
+param,test-maize_seed-2,hi,मक्का के बीजों का अंकुरण नहीं हो रहा,maize_seed,cross_ranked,3,scenario:maize_seed-0,en,Purchased maize seeds failed to germinate,1
+param,test-maize_seed-2,hi,मक्का के बीजों का अंकुरण नहीं हो रहा,maize_seed,cross_ranked,4,scenario:maize_seed-3,en,Poor emergence from newly planted maize seed,1
+param,test-maize_seed-2,hi,मक्का के बीजों का अंकुरण नहीं हो रहा,maize_seed,cross_ranked,5,scenario:paddy_stem-4,or,ଧାନ କାଣ୍ଡରେ ପୋକ ଯୋଗୁଁ ଗଛ ଶୁଖୁଛି,0

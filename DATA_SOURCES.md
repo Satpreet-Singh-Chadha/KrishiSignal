@@ -1,0 +1,14 @@
+# Data provenance and attribution
+
+| Asset | Origin | Rights / constraints | Included |
+|---|---|---|---|
+| Historical KCC excerpt | Department of Agriculture & Farmers Welfare KCC calls; convenience mirror [skylord/KCC-Sample-Dataset-100k](https://huggingface.co/datasets/skylord/KCC-Sample-Dataset-100k), dataset viewer rows at top of train split | Mirror metadata declares Apache 2.0; original public government dataset subject to applicable [Government Open Data License–India](https://data.gov.in/government-open-data-license-india). Retain attribution; no government endorsement. Mirror provenance not independently reconciled with original. | 20 rows, manually transcribed; dates truncated to day; no KCC answers |
+| Official KCC catalog | [data.gov.in catalog](https://data.gov.in/catalog/district-wise-and-month-wise-queries-farmers-kisan-call-centre-kcc) | Check resource-specific terms and actual API access | Link and ingestion adapter; full data not downloaded |
+| Scenario corpus + holdout | Authored for this project; `src/data/generate_demo.py` | Illustrative only; translations/labels not independently checked | 48 reports, 27 queries (24 relevant + 3 irrelevant) |
+| Mechanical benchmark | Deterministic generated stress workload in `src/benchmark.py` | Synthetic, not semantic evidence | JSON measurements only |
+| Model | [BharatGen Param2-Embedding-1.4B](https://huggingface.co/bharatgenai/Param2-Embedding-1.4B) | Apache 2.0; event endpoint terms may differ | Adapter; no weights/keys/actual vectors bundled |
+| Software | Python (PSF licence), NumPy (BSD-3-Clause), browser platform, original vanilla JS/CSS; optional python-pptx (MIT), Playwright (Apache-2.0) and Chromium (BSD-style plus third-party notices) | Retain third-party notices if redistributing dependencies; dependencies not bundled | Requirements and original source |
+
+The source mirror's displayed rows were inspected 16 December 2026. The 20 seed rows were selected from the first visible historical records in the train viewer; exact public call IDs are preserved in the CSV, and original displayed query text is used. Data only from the first historic slice, no random sampling or representative coverage. All source report IDs are public record identifiers, not farmer identifiers. Names/answers not included. No personal identifying information should be supplied to the application; redaction is partial. `src/data/demo.csv` and `src/data/eval.csv` are authored fictional text, not translated government records.
+
+Do not infer geography-wide complaint rates, unique farmer counts or outbreak incidence from these samples. For production, get institutional permission and privacy review, a sampling plan and normalized region/crop taxonomy. Import provenance must be documented by the operator. No data from gated/noncommercial datasets is bundled.

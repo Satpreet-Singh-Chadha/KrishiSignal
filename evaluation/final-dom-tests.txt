@@ -1,0 +1,1 @@
+PASS: Chromium DOM rendering and interactions via test-only bridge to actual local HTTP server; desktop/mobile, search, intake, action, evaluation, fail-closed, responsive width, no JS errors. Direct browser navigation separately blocked by administrator; actual fetch transport/CSP not browser-tested.
