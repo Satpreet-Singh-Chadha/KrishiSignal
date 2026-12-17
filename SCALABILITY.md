@@ -1,7 +1,7 @@
 # Scalability and feasibility
 
 ## Current implementation (measured)
-A local monolith with SQLite WAL, a composite scope index, stable hashed document-embedding cache, batch model calls, bounded candidate groups and a cap of 5,000 reports per analysis. It avoids repeated model inference for identical report text. Exact cosine over active group leaders, exact dense retrieval over filtered reports; **no ANN index, no national-scale deployment; live small-corpus retrieval measured on participant Windows run, no national-scale or standalone inference benchmark.** GUI filters and eight-group pagination; server serializes analysis and returns scoped evidence in one response. Do not expose current HTTP server as a public multi-user service.
+A local monolith with SQLite WAL, a composite scope index, stable hashed document-embedding cache, cached embedding calls (scalar on event API; batch-capable self-host profile), bounded candidate groups and a cap of 5,000 reports per analysis. It avoids repeated model inference for identical report text. Exact cosine over active group leaders, exact dense retrieval over filtered reports; **no ANN index, no national-scale deployment; live small-corpus retrieval measured on participant Windows run, no national-scale or standalone inference benchmark.** GUI filters and eight-group pagination; server serializes analysis and returns scoped evidence in one response. Do not expose current HTTP server as a public multi-user service.
 
 | Mechanical synthetic workload | Ingest | Lexical grouping | Median lexical search |
 |---|---:|---:|---:|
@@ -9,6 +9,20 @@ A local monolith with SQLite WAL, a composite scope index, stable hashed documen
 | 5,000 records | 0.1762 s | 0.1136 s | 40.835 ms |
 
 Measured in `evaluation/benchmark.json` on one build environment, repeated texts and distinct IDs with distributed state/crop buckets. This deliberately cheap workload is not a real-user load test. Worst-case leader comparisons can be quadratic in an active bucket; search rebuilds matrices from cache. Timings do not include Param inference, network, load or large payload transfer.
+
+## Measured historical semantic benchmark (17 Dec)
+
+| Measure | Actual result |
+|---|---:|
+| Reference reports / held-out queries | 1,000 / 100 |
+| Native dimensions | 2,048 |
+| Matrix size (float32) | 8,192,000 bytes (8.192 MB) |
+| Median local semantic retrieval | 1.121 ms |
+| p95 local semantic retrieval | 1.514 ms |
+| Median local BM25 | 1.714 ms |
+| Index and query wall time | 741.98 s |
+
+Source: [participant's historical benchmark](evaluation/historical_benchmark.json). Retrieval timings exclude API and initial indexing; the wall time includes API, cache and local work. This is an exact-search benchmark, not concurrent load or standalone model throughput. Runtime still caps analysis at 5,000 reports per scope. The benchmark is not a national-scale clustering test.
 
 ## Capacity projections (assumptions, not benchmarks)
 Projected self-host configuration of 512 dimensions × 4 bytes per float32 = 2,048 bytes/vector. Assume one vector per unique report, no cache reuse; exact same text can reduce embedding count. At 256 dims, halve raw storage; at 1,024, double; at 2,048, quadruple. Test quality before lowering dimension. Decimal GB below. Hypothetical ANN/index overhead 1.5–2.5× raw vectors (not measured; vendor/index-specific), separate metadata, replication and backups excluded.

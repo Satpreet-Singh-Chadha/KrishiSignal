@@ -1,27 +1,20 @@
-# Submission audit — 17 Dec 2026
+# Submission audit — 2.1 documentation pass, 17 Dec 2026
 
-Official checklist: https://bharatgen.com/events/embeddathon/submissions/
-
-| Requirement | Audit result |
+| Check | Evidence / status |
 |---|---|
-| Relevant Indian use case | Implemented agricultural issue grouping and investigation workflow |
-| Code in src/ | Complete, including browser frontend, data and tests |
-| README | Includes purpose, users, run commands, model-call inventory, results, languages, credits and limitations |
-| One model only | Source review: Param embedding adapter and Windows transport; no other AI dependency; deterministic BM25/Jaccard baseline explicitly selected |
-| Real inference | Successful participant-run event API smoke test and paired evaluation reported; not independently rerun in build sandbox |
-| Evaluation queries and outputs | Queries/corpus included; actual local baseline output included; original participant raw Param outputs imported by finalizer before publication |
-| .env.example and .gitignore | Names only; excludes .env, private data and runtime caches |
-| Secrets | Credential-pattern scan and ZIP integrity check; never publish actual key or private runtime data |
-| Tests | 17 core/evidence tests plus local HTTP workflow tests, logs in evaluation/; desktop/mobile recorded viewer DOM bridge passed (direct navigation/CSP still not tested) |
-| Data and software credits | DATA_SOURCES.md and README; historical convenience mirror not independently reconciled with original; authored evaluation clearly separated |
-| Feasibility and scale | Measured small synthetic baseline, live small-corpus timings, explicit 5,000-row analysis cap and mathematical projections |
-| Presentation | Updated original participant-run aggregates, clear limitations |
-| Public repo | Team lead must publish and verify access; no account action performed |
-| Form | Text prepared; team lead submits once before 9 PM IST |
-| Public demo | Optional, not deployed; recorded evaluation remains viewable locally after key expires |
+| Official rules | Event page confirms 9 PM IST deadline, public repository, README, evaluation, single model and team-lead-only submission |
+| Repository baseline | 2.0 commit `899a64e` and published original detailed evaluation / evidence audit inspected; live root listing may be stale in browser tool |
+| Public demo | GitHub Pages deployment previously verified; participant confirms public URL opens |
+| Code and runtime model | Original and upgrade source reviewed; only Param 2 inference adapter, explicit deterministic baseline. 2.1 does not change runtime source |
+| Original experiment | Participant's actual live run; prior published evidence audit verified ranking arithmetic and pair counts; no new inference in 2.1 |
+| Historical experiment | Original uploaded JSON; per-query rankings/label agreement and macro metrics independently recomputed in 2.1 |
+| Threshold experiment | Original uploaded JSON; development and held-out acceptance counts recomputed from recorded scores in 2.1 |
+| Regression | 24/24 unit tests and isolated local HTTP integration rerun on reconstructed codebase from supplied archives |
+| Earlier browser checks | Existing logs retained; desktop/mobile demo DOM interaction tested earlier; no new browser E2E run of public deployment |
+| Security | No credentials or private data added by patch; existing `.gitignore` excludes `.env`, raw, runtime/cache/database files; entire Git history not independently scanned |
+| Evidence retention | No evaluation JSON/CSV, code, raw data, runtime database or GitHub Pages file replaced by this patch |
+| Licensing and privacy | Sources, library credits and mirror provenance/reuse caveats documented; no guarantee of anonymization or production permissions |
+| Presentation | Refreshed deck includes controlled, historical and threshold results with limitations |
+| Submission | Team lead must apply/push 2.1 patch, confirm public links and submit once; no form submitted by development agent |
 
-## Finalization guard
-This staging repository cannot be represented as having original per-query Param results until `src/finalize_submission.py` successfully imports the real participant JSON, verifies it and produces `KrishiSignal_Public_Repository.zip`. It does not call the event API or fabricate missing rows. It reruns the local tests and creates a hash-linked evidence audit. The original run did not log per-negative ranked outputs or exact cluster membership. Do not claim independent field validation, national scale performance, or production deployment.
-
-## Reviewer risk notes
-Originality is the project-specific operations workflow, not the invention of semantic clustering. Event key is team-only; keep any public demo offline/recorded, or use an authorised self-hosted model. Check event terms for sharing recorded evaluation. Prior chat disclosure of key means rotation should be considered with organiser if supported; do not invalidate access before completing verification. No source code contains the supplied key. Source review is not a penetration test. Larger real-world sample, independent labels, threshold calibration and secure institutional pilot are future work.
+Original audit: [evaluation/EVIDENCE_AUDIT.md](evaluation/EVIDENCE_AUDIT.md). Test evidence: [extra/submission-polish-tests.txt](extra/submission-polish-tests.txt). The public source tree and full Git history were not exhaustively downloaded here; this is not a blanket certification of every remote file or production readiness.

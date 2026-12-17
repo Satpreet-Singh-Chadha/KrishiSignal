@@ -1,46 +1,31 @@
 # KrishiSignal
-
-<!-- KS-UPGRADE-START -->
-## KrishiSignal 2.0 — evidence and judge demo
-
-The original 48-report, 27-query controlled evaluation is retained unchanged. [Recorded evidence explorer](docs/index.html) replays the original real model outputs; it is not live inference.
-
-[Additional evaluation methodology](UPGRADE_EVIDENCE.md).
-
-Historical weak-label benchmark: **1000 reference reports, 100 held-out queries**, 323 crop/query-type categories. Relevance is a weak proxy from source metadata, not confirmed identical incidents.
-
-| Metric | BM25 | Param 2 |
-|---|---:|---:|
-| Top-1 same crop/query type | 24.00% | 28.00% |
-| Precision@5 | 14.60% | 16.00% |
-| Recall@5 | 14.58% | 16.47% |
-| MRR@5 | 30.18% | 34.02% |
-
-Actual cached matrix: 2048 dimensions, 8,192,000 bytes; local retrieval p95 1.514 ms (excludes API and cache creation).
-
-[Historical benchmark results and ranked IDs](evaluation/historical_benchmark.json).
-
-Threshold experiment (authored held-out stress cases): default 0.55 vs development-selected 0.800. False accept rate 58.33% vs 0.00%; positive success 100.00% vs 100.00%. Production threshold remains unchanged. [Detailed experiment](evaluation/threshold_calibration.json).
-
-Additional model-call inventory: `src/upgrade/calibrate.py` uses a Param probe, corpus embeddings and authored query embeddings. `src/upgrade/real_benchmark.py` uses a Param probe, one event scalar call per uncached eligible historical query/document; SQLite caches reuse. All ranking, cutoff calibration, metrics and replay are deterministic; no other model.
-
-The KCC mirror is [skylord/KCC-Sample-Dataset-100k](https://huggingface.co/datasets/skylord/KCC-Sample-Dataset-100k) (declared Apache-2.0; government data provenance not independently reconciled). Raw source and SQLite cache are not published.
-
-GitHub Pages can serve `docs/index.html` without a backend or API key. For the optional demo URL, verify the actual published page opens publicly.
-<!-- KS-UPGRADE-END -->
-
 ### Every farmer's concern. One collective signal.
+**Multilingual agricultural incident coordination · BharatGen Embeddathon 2026 · IIT Bombay**
 
-KrishiSignal is a local multilingual operations console for Indian agricultural extension teams. It links related farmer reports using BharatGen Param 2 Embedding, shows the original evidence and regional context, and lets an officer assign and track investigations. It does not generate advice or diagnose crops. Developed for BharatGen Embeddathon 2026 at IIT Bombay.
+[**Explore the public interactive demo**](https://satpreet-singh-chadha.github.io/KrishiSignal/) · [Evaluation](EVALUATION.md) · [Pitch deck](extra/KrishiSignal_Pitch.pptx) · [Scalability](SCALABILITY.md) · [Run locally](#run-locally)
 
-![Historical KCC workspace, keyword baseline](extra/dashboard.png)
-*Actual local interface capture with a historical excerpt and the explicitly selected keyword baseline. Not a live Param result.*
+> The public demo replays actual recorded Param 2 results; it is not a live inference endpoint. The downloadable local application supports live Param 2 through authorised credentials and has an explicitly selected keyword baseline.
 
-## Why it matters and who uses it
+## Why KrishiSignal
 
-ICAR–IASRI documented over 30 million Kisan Call Centre query-call records in its July–September 2022 newsletter. Each call may contain an important signal, but similar concerns written in different scripts or words can be hard to triage together. Extension officers, FPOs, agricultural universities and helpline supervisors need evidence-linked groups and an accountable response queue, not another farmer chatbot. Related agricultural analytics research already exists; this project's contribution is a lightweight multilingual grouping-to-action workflow, not a claim of first-ever clustering.
+Agricultural extension teams receive similar concerns in different languages and wording. Reviewing them individually can hide patterns. ICAR–IASRI documented over 30 million Kisan Call Centre query-call records in its 2022 newsletter (historical volume, not a current count). KrishiSignal helps extension officers, Farmer Producer Organisations (FPOs), NGOs and helpline supervisors find related reports, review evidence and coordinate investigations. It does **not** diagnose diseases, write answers or prescribe treatment.
 
-Sources: [ICAR–IASRI newsletter](https://www.iasri.res.in/uploads/Revised/IASRI%20July-September%202022.pdf), [Government KCC catalogue](https://data.gov.in/catalog/district-wise-and-month-wise-queries-farmers-kisan-call-centre-kcc), [related AgriTrack research](https://www.nature.com/articles/s41598-026-57248-0). No government endorsement, customer adoption or live institutional integration is claimed.
+**Collect → Link → Review → Act.** Import reports or submit field text; retrieve semantically related concerns; inspect crop, location, time and original text; assign a field investigation, save its status and export the review queue.
+
+![Local historical workspace with the keyword baseline selected](extra/dashboard.png)
+*Actual local screenshot of the historical excerpt, keyword mode; not a live Param screenshot.*
+
+## Evidence at a glance
+
+| Experiment | Measured result | Interpretation |
+|---|---|---|
+| Controlled multilingual retrieval | 95.83% cross-language top-1 vs 12.50% BM25 | 23/24 vs 3/24 positive queries; five tested languages |
+| Controlled issue grouping | F1 81.19% vs 1.65% Jaccard | 48 authored reports grouped into 14 vs 47; missed links remain |
+| Historical retrieval | 28% top-1 label agreement vs 24% BM25 | 1,000 reference reports, 100 held-out queries, 20 states |
+| Threshold stress test | 7/12 → 0/12 unrelated queries accepted | All 12 positives retained; experimental cutoff only |
+| Local semantic retrieval | 1.514 ms p95 at 1,000 vectors | Precomputed 2,048-dimensional matrix; excludes API/index creation |
+
+These are actual participant-run experiments, not production accuracy guarantees. The controlled sets are authored, not independently validated. Historical crop/query-type labels are weak relevance proxies (including numeric/noisy values), not verified same incidents. See the full [evaluation](EVALUATION.md) and raw evidence files for failures and protocol.
 
 ## Run locally
 
@@ -51,96 +36,104 @@ python -m pip install -r requirements.txt
 python src/app.py
 ```
 
-Open http://127.0.0.1:8765. Without an API key the app starts in the **explicit keyword baseline**, with historical and authored demonstration workspaces. The Model evaluation page displays saved results and, after original results import, the actual ranked source reports. The recorded viewer is not live inference. It works without a key.
+Open http://127.0.0.1:8765. Without credentials, choose the explicit keyword baseline and inspect the saved model evaluation. Select the historical excerpt, authored scenario or imported workspace. Filter by state/crop; search, submit an illustrative report, inspect evidence and assign a task. Tasks persist locally in SQLite.
 
-### Live Param mode (registered team only)
+### Live Param 2 (authorised team access only)
 
 ```sh
 python src/connect_param.py
 ```
 
-Enter your event key privately at the hidden prompt (input is not echoed). Windows uses the successful PowerShell HTTP transport; non-Windows uses Python HTTP. This probes the event endpoint, detects native dimensions and starts the local app. Keep the window open. The participant's successful Windows run returned 2,048-dimensional vectors. To start a new paired evaluation before launch, use `python src/connect_param.py --evaluate` (uses API quota). Never share the event key or proxy it through a public demo. The original evaluation does not need to be rerun for packaging.
+Enter the private event key at the hidden prompt. Windows uses PowerShell HTTP transport (verified on the participant computer); other systems use Python HTTP. The connector probes the endpoint, detects vector dimensions, and launches the local app. A new evaluation is optional (`python src/connect_param.py --evaluate`), consumes quota and overwrites `evaluation/evaluation.json`; preserve the original evidence before any rerun. Event access is temporary. Do not publish or proxy the team key. The public demo does not require it.
 
-For a self-hosted server, copy `.env.example` to `.env` privately and set the loopback URL, `PARAM_PROFILE=selfhost`, `PARAM_DIMENSIONS=512`, `PARAM_BATCH_SIZE=16` and the official model alias if the server requires it. `PARAM_API_KEY` is optional for a local unauthenticated model server. The event client defaults to the exact organiser-provided endpoint and scalar model alias when launched through `connect_param.py`.
+### Architecture and feasibility
 
-### User workflow
-
-1. Choose the **Illustrative scenario**, **Historical KCC excerpt**, or a separately imported dataset.
-2. Select Param 2 if configured, filter by state and crop, inspect grouped original reports, dates, district coverage and review signals.
-3. Search using Hindi, Marathi or another supported script. Results are source reports, not generated text. Switch to the keyword baseline for comparison.
-4. Add an authored field report or import authorised CSV. Assign a group for investigation; notes and status persist in SQLite. Export a CSV review queue.
-5. Open Model evaluation to compare saved metrics and original recorded ranking outputs.
-
-## Architecture and algorithms
-
-```
-CSV / field text -> validation / basic redaction -> SQLite reports
-                              |
-                  Param 2 embedding adapter (only model)
-                              |
-           cached, normalized float32 vectors + exact cosine
-                              |
-       same-state/crop, bounded 14-day leader grouping and search
-                              |
-             evidence review -> persistent officer actions
+```text
+CSV / field report -> validation + partial redaction -> SQLite reports
+                                 |
+                     Param 2 embedding adapter (only AI)
+                                 |
+                 normalized float32 vectors + cache
+                                 |
+         exact cosine search / bounded chronological grouping
+                                 |
+            evidence + review signals -> investigation queue
 ```
 
-Python stdlib local HTTP server, NumPy, SQLite WAL and vanilla browser HTML/CSS/JS. Group leaders are chronological; compare only active same-state and exact crop groups, using cosine >= 0.78 (configurable). The representative is a source report, not generated text. Groups are compared within 14 days; district coverage is displayed. Search uses cosine > 0.55; these are initial thresholds, not calibrated confidence. The separate deterministic baseline uses BM25 retrieval and token Jaccard grouping (0.40). There is no silent fallback. Recent versus previous seven-day report volume is a review heuristic relative to the latest date in the selected scope. A group is not a confirmed disease, unique farmer count or true incidence estimate. Group IDs depend on leader and config; backfills can change them. Human review is essential.
+Python standard-library HTTP server, NumPy, SQLite WAL and vanilla HTML/CSS/JS. Chronological leader grouping compares active same-state, exact-crop reports within 14 days; cosine cutoff 0.78. Keyword baseline: BM25 retrieval and Jaccard grouping (0.40). Production semantic search cutoff remains >0.55; experimental 0.80 is **not deployed**. Recent vs prior seven-day counts are review heuristics relative to latest date in scope. Group identifiers depend on leaders/configuration and may change with backfills. No silent fallback. Scope cap 5,000 reports; exact search, no deployed ANN index. Groups represent related reported concerns, not confirmed disease events or unique farmer counts.
 
-## Every model call (complete inventory)
+## Every model call (competition disclosure)
 
-**The only AI model is BharatGen Param 2 Embedding.** `src/embeddings.py` is the sole inference adapter; `src/windows_transport.py` is its Windows transport. No LLM, external translation, other embedding model or AI reranker. NumPy cosine and BM25/Jaccard are ordinary deterministic calculations.
+**Param 2 Embedding is the sole AI model.** No LLM, reranker, translation, speech or vision model. All inference uses `src/embeddings.py` (Windows HTTP transport: `src/windows_transport.py`). All ranking, grouping, trend calculation, evaluation and replay use deterministic computation.
 
-| Call path | Input / purpose | When it runs |
-|---|---|---|
-| `connect_param.py` | One fixed public greeting | Explicit live connectivity and native dimension probe |
-| `smoke_param.py` | Two fixed authored agricultural phrases | Optional live smoke test |
-| `engine.vectors` -> `Param.encode` | Normalised, redacted original report texts | Dashboard grouping, export or search, only when Param engine is selected; cached document misses only |
-| `engine.search` -> `Param.encode(cache=False)` | One search phrase | Per nonempty Param search; no query cache |
-| `evaluate.py --live` | Authored corpus and held-out test query texts | Explicit evaluation, same document and query paths as above |
+| Call path | Input and trigger |
+|---|---|
+| `src/connect_param.py` | Fixed greeting; explicit model probe/dimension detection before live launch |
+| `src/smoke_param.py` | Two authored phrases; optional live smoke test |
+| `src/engine.py` → `Param.encode` | Report texts on Param dashboard/grouping/search/export; cached document misses only |
+| `src/engine.py` → `Param.encode(cache=False)` | Search text once per nonempty Param query |
+| `src/evaluate.py --live` | Original authored corpus and test inputs via the same embedding paths |
+| `src/upgrade/calibrate.py` | Probe, original corpus and authored stress queries; cached embeddings |
+| `src/upgrade/real_benchmark.py --live` | Probe, eligible historical document/query texts; cached embeddings |
 
-Event profile: POST to `https://api-3cf4b59f.bharatgen.com/v1/embeddings` with Bearer authentication, content-type JSON, `{"model":"param2-embedding","input":"..."}`. One text per request, no extra dimensions/instruction fields assumed. Official self-host profile supports documented batch inputs, optional `instruction` on query embeddings and configurable dimensions. Both normalize vectors, validate shape/finiteness and retry bounded transient errors; event credentials are restricted to the official remote endpoint. No model call for ingestion alone, lexical mode, trend counting, actions, evidence replay or final packaging. Optional OGD ingestion makes a separate conventional data-download request, not a model call. No secrets in logs, front-end or archive. Model docs: [Param 2](https://bharatgen.com/models/text/param-2-embedding/).
+Event request: POST `https://api-3cf4b59f.bharatgen.com/v1/embeddings`, Bearer header, JSON `{"model":"param2-embedding","input":"..."}`. Scalar input; event returns 2,048 dimensions. No unsupported instruction or dimension fields assumed. Official self-host profile allows documented batch input, dimensions and query instruction. Normalise and validate vectors; bounded retries; cache keyed by model configuration, input and instruction. No model calls during ingestion alone, keyword mode, investigation updates, evidence replay or packaging. The optional OGD downloader is a conventional data fetch, not a model. No secret is included in the demo.
 
-## Measured results — original participant run, 17 Dec 2026
+## Evaluation and reproducibility
 
-The participant's Windows terminal reported a successful live smoke test (2 × 2,048 vectors; example cosine 0.9124) and the following results. Original run timestamp 04:28:15 UTC. This is a **controlled authored evaluation**, not independent agricultural field accuracy. The original per-query JSON should be imported with the provided finalizer; the displayed aggregate metrics are transcribed from the successful terminal output. The finalizer verifies rank arithmetic and includes the original raw file unchanged.
+### A. Controlled multilingual retrieval and grouping
 
-| Metric | BM25 / Jaccard | Param 2 |
+48 authored reports across eight topics, 24 positive paraphrases and three unrelated queries. English, Hindi, Marathi, Odia, Kannada. Same-author dataset; not independently human validated. Cross-language-only metrics remove same-language documents before ranking. Raw original detailed JSON and returned texts are retained: [results](evaluation/evaluation.json), [queries](evaluation/queries.csv), [corpus](evaluation/corpus.csv), [returned reports](evaluation/returned_reports.csv), [original audit](evaluation/EVIDENCE_AUDIT.md).
+
+| Metric | Keyword baseline | Param 2 |
 |---|---:|---:|
-| Top-1 topic accuracy | 79.17% | 100.00% |
-| Recall@5 | 29.17% | 72.92% |
-| Cross-language-only top-1 | 12.50% | 95.83% |
-| Cross-language-only Recall@5 | 5.21% | 88.54% |
+| Top-1 topic agreement | 79.17% | **100.00%** |
+| Cross-language-only top-1 | 12.50% | **95.83%** |
+| Cross-language-only Recall@5 | 5.21% | **88.54%** |
+| Mixed-language Recall@5 | 29.17% | 72.92% |
 | Pairwise grouping precision | 100.00% | 100.00% |
 | Pairwise grouping recall | 0.83% | 68.33% |
-| Pairwise grouping F1 | 1.65% | 81.19% |
-| Unrelated queries with returned hits | 0 / 3 | 1 / 3 |
-| Resulting groups (48 inputs) | 47 | 14 |
-| Median retrieval incl. API / first index work | 0.268 ms | 1,465.003 ms |
+| Pairwise grouping F1 | 1.65% | **81.19%** |
+| Unrelated queries returning hits | 0/3 | 1/3 |
+| Groups from 48 reports | 47 | 14 |
 
-48 authored reports, 24 positive paraphrases, 3 unrelated queries; eight topics. Same-author evaluation, not independently human validated. Mixed-language Recall@5 is capped at 5/6 (83.33%) because each query has six relevant docs. Cross-language-only rankings exclude same-language docs, leaving four relevant docs. Reported 17× cross-language recall ratio and +83.33 percentage-point improvement are on this corpus only. Grouping reduced 48 reports to 14 groups, not a measured time saving. Negative acceptance and missed merges remain limitations. See [evaluation](EVALUATION.md), [queries](evaluation/queries.csv), [corpus](evaluation/corpus.csv), and [terminal aggregate evidence](evaluation/reported_live_summary.json).
+Cross-language Recall@5 improved about 17× on this controlled corpus. A 48-to-14 group reduction is not a measured time saving. Median API-inclusive query latency 1,465 ms; p95 2,148 ms, including first-run indexing work in the timing distribution.
 
-**Languages actually tested:** English, Hindi, Marathi, Odia and Kannada. Other languages supported by the provider are not claimed to have been validated by this project.
+### B. Historical weak-label retrieval
 
-## Data and credits
+100,000 source rows processed; 1,000 reference records and 100 disjoint held-out query texts sampled with seed 20261217. 20 states, 323 crop/query-type categories, dates 2009–2025. Same candidate set for both methods. No labels passed into embedding or BM25. Crop + query type is a weak relevance proxy; numeric labels and broad categories limit interpretation. No multilingual accuracy claim from this experiment.
 
-- 20 public historical KCC query records dated 8–9 Dec 2016, from the [skylord/KCC-Sample-Dataset-100k mirror](https://huggingface.co/datasets/skylord/KCC-Sample-Dataset-100k). Government origin, mirror attribution and terms in [DATA_SOURCES.md](DATA_SOURCES.md); not representative or a current feed. Query text only, no historical advice. Mirror provenance not independently reconciled against original export.
-- 48 authored fictional reports, 27 authored test queries, five languages, separate from the historical sample. Labels are never used by runtime search or grouping; they are used only for evaluation and recorded output inspection. No independently validated translation quality.
-- Original software developed for this entry using AI coding assistance, permitted by the event. Python (PSF), NumPy (BSD-3-Clause); [BharatGen Param 2 model](https://huggingface.co/bharatgenai/Param2-Embedding-1.4B) (Apache 2.0). Third-party data/model licences and service conditions apply. python-pptx is an optional deck-authoring dependency, Playwright/Chromium optional browser-test tools, not runtime AI.
+| Metric | BM25 | Param 2 |
+|---|---:|---:|
+| Top-1 crop/query-type agreement | 24.00% | **28.00%** |
+| Precision@5 | 14.60% | 16.00% |
+| Recall@5 | 14.58% | 16.47% |
+| MRR@5 | 30.18% | 34.02% |
 
-Import an authorised CSV/JSONL from the original data source after privacy/licence review:
+Measured precomputed semantic matrix: 8,192,000 bytes; median local retrieval 1.121 ms, p95 1.514 ms. Index and query wall time 741.98 s (API/cache/local work). [Full historical results](evaluation/historical_benchmark.json).
 
-```sh
-python src/ingest.py file path/to/kcc.csv --source "Government KCC dataset; source resource and download date" --limit 1000
-```
+### C. Threshold calibration
 
-The OGD download adapter is documented in `src/ingest.py`; it uses a separate `OGD_API_KEY`, not the event model key. Bulk government download has not been executed here. Data remains scoped by dataset; no full national data ingestion claim. Pattern redaction is partial; do not send personal data without approval.
+Original authored positives split by topic; 12 authored positives and 12 separately authored negatives per development/held-out split. Threshold selected on development only, then evaluated on held-out cases. Cosine score is not a probability.
 
-## Feasibility and scalability
+| Held-out stress test | Existing cutoff 0.55 | Experimental cutoff 0.80 |
+|---|---:|---:|
+| Correct positives accepted | 12/12 | 12/12 |
+| Unrelated queries accepted | 7/12 | 0/12 |
+| Acceptance precision | 63.16% | 100.00% |
 
-Tested local prototype caps analysis at 5,000 reports per filtered scope. The original mechanical stress test measured 5,000 synthetic rows at ~114 ms lexical grouping and ~41 ms median lexical search; no inference or network in those timings. The original participant run measured ~1.47 s median API-inclusive retrieval on 48 authored docs. At native 2,048 float32 dimensions, one million unique vectors require 8.192 GB raw; projected self-hosted 512 dimensions require 2.048 GB. Quality at smaller dimensions has not been evaluated. Production roadmap: background workers, region/crop/time partitions, ANN candidate retrieval, stable groups, audited review workflows, security and independent evaluation. See [SCALABILITY.md](SCALABILITY.md) for cost assumptions and 1k–10M capacity calculations. No deployed production system or measured national-scale capacity is claimed.
+Runtime cutoff remains unchanged; calibration is an experiment, not a deployed safety guarantee. [Full calibration results](evaluation/threshold_calibration.json). [Methods and failure cases](EVALUATION.md).
 
-## Testing and security
+## Scale and adoption
+
+At 2,048 float32 dimensions, raw storage is 8.192 GB per million unique vectors; at 512 dimensions it is projected at 2.048 GB (quality at reduced dimensions not tested). The measured 1,000-record benchmark supports a small pilot, not national throughput. Path to scale: authorised ingestion, stable reviewed groups, async batching/caching, regional partitions, pgvector/FAISS HNSW candidates, exact verification, tenant security and auditability. [Cost assumptions and 1k–10M projections](SCALABILITY.md).
+
+Start with an FPO or agricultural extension partner and independent bilingual agronomist labels. Measure triage time, false merges, investigation closure and operating cost before commercialization. ICAR's KCC-CHAKSHU already analyses helpline data; our contribution is a lightweight multilingual **report-to-investigation workflow** for smaller organisations, not a claim to be the first agricultural analytics system. No adoption or government partnership claimed.
+
+## Data, credits and safeguards
+
+20 historical seed reports from the publicly listed KCC mirror; historical benchmark from the same 100k-row source. Government-origin data and mirror attribution/rights caveats in [DATA_SOURCES.md](DATA_SOURCES.md). Public historical benchmark results contain hashed IDs, coarse labels and scores, not raw farmer text. Authored corpus and test queries are separate. Redaction is partial; no sensitive data should be entered or sent without permission. Raw downloads, databases, embeddings and secrets remain local. Python (PSF), NumPy (BSD-3-Clause), original browser code; optional python-pptx (MIT) and Playwright (Apache-2.0). AI coding assistance was used; the event permits it.
+
+## Testing and post-event use
 
 ```sh
 cd src
@@ -148,31 +141,19 @@ python -m unittest discover -s tests -v
 python tests/http_check.py
 ```
 
-Finalizer reruns tests using no model credentials and verifies evidence. Optional browser tests require Playwright/Chromium; local DOM bridge tests use the actual backend but do not verify direct browser transport/CSP. Local server binds to 127.0.0.1, validates Host/Origin/fetch-site, requires a token for mutations, validates inputs, uses parameterised SQL and safe DOM text, escapes CSV formula prefixes, sets CSP. This is a local prototype, not a publicly exposed service. No database, raw imports, keys or model vector cache should be published. Review event terms before sharing any saved outputs beyond judges. See [AUDIT.md](AUDIT.md).
+24 unit tests and isolated local HTTP integration passed on the reconstructed codebase at the 2.1 documentation pass; live inference was measured previously on the participant computer. The local server binds to loopback, validates request origins, token-protects mutations and escapes CSV output. Not a public multi-user service. See [AUDIT.md](AUDIT.md).
 
-## After event access expires
+After event access ends, use the public replay, saved local evaluation and keyword baseline. New semantic inference requires the same official Param 2 weights/API; self-hosting is documented by [BharatGen](https://bharatgen.com/blogs/introducing-param-2-embedding-model/), but not deployed here. Configure `.env.example` privately for a loopback self-host server, `PARAM_PROFILE=selfhost`, supported dimensions and official model alias. GPU, model revision and licensing must be validated. Never substitute another model.
 
-Use the saved evaluation viewer and keyword baseline without a key. For new semantic queries, the official Param 2 weights may be self-hosted subject to licence and infrastructure. BharatGen documents an inference container; see [model launch post](https://bharatgen.com/blogs/introducing-param-2-embedding-model/). Example deployment (unverified here; review and pin image/model revisions and remote code first):
+## Repository guide
 
-```sh
-docker run --gpus all -p 127.0.0.1:8000:8000 --entrypoint param2-embedding-serve \
- bharatgenai/vllm-openai-param2-embedding:v0.35.0 \
- --model bharatgenai/Param2-Embedding-1.4B --max-model-len 2048 --trust-remote-code
-```
+| Location | Purpose |
+|---|---|
+| `src/` | App, browser UI, Param adapter, evaluation and tests |
+| `evaluation/` | Original detailed evidence, test corpora, historical benchmark, calibration, logs |
+| `docs/` | Credential-free recorded evidence explorer (GitHub Pages) |
+| `extra/` | Judge deck, interface captures, test reports |
+| [DEMO.md](DEMO.md) · [PITCH.md](PITCH.md) | Jury walkthrough and Q&A |
+| [SUBMISSION.md](SUBMISSION.md) | Current form-ready project text |
 
-Do not assume API access is extended with the competition deadline. New inference fails explicitly when unavailable; recorded rankings remain labelled as recorded. No substitute model or fake replay.
-
-## Repository map
-
-- `src/`: complete application, frontend, data, ingestion, model transport, tests and evaluation tooling.
-- `evaluation/`: inputs, recorded metrics, original raw results after import, returned source text CSV, test logs and mechanical benchmark.
-- `extra/`: judge presentation and actual baseline interface screenshots.
-- `DEMO.md`, `PITCH.md`, `SUBMISSION.md`: demo, pitch and form-ready answers.
-- `.env.example`: names only. `.gitignore`: excludes secrets, private data and caches.
-
-Competition [rules](https://bharatgen.com/events/embeddathon/) and [submission checklist](https://bharatgen.com/events/embeddathon/submissions/), deadline **17 December 2026 at 9 PM IST**. Team lead submits once. Public GitHub repository required; public live demo and slides optional.
-
-<!-- EVIDENCE_STATUS -->
-## Final evidence status
-
-Original live evaluation imported and arithmetic-checked. See [raw results](evaluation/evaluation.json), [returned reports](evaluation/returned_reports.csv) and [evidence audit](evaluation/EVIDENCE_AUDIT.md). The recorded original live run used the registered event endpoint. Public hosting and competition submission must still be done by the team lead.
+Sources: [KCC government catalogue](https://data.gov.in/catalog/district-wise-and-month-wise-queries-farmers-kisan-call-centre-kcc), [ICAR–IASRI 2022 newsletter](https://www.iasri.res.in/uploads/Revised/IASRI%20July-September%202022.pdf), [ICAR 2023–24 annual report](https://icar.gov.in/sites/default/files/2025-04/ICAR%20Annual%20Report%202023-24-english.pdf#page=153), [KCC mirror](https://huggingface.co/datasets/skylord/KCC-Sample-Dataset-100k), [Param model](https://bharatgen.com/models/text/param-2-embedding/), [Embeddathon rules](https://bharatgen.com/events/embeddathon/).

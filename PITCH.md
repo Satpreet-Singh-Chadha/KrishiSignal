@@ -1,31 +1,36 @@
-# Judge-facing pitch
+# KrishiSignal — Judge pitch
 
 ## One line
-KrishiSignal turns multilingual agricultural concerns into evidence-linked issue groups and accountable investigations.
+Multilingual agricultural incident coordination powered solely by BharatGen Param 2: connect related reports, review original evidence and assign investigations.
 
 ## 30 seconds
-Farmers can describe the same problem in different languages. KrishiSignal uses BharatGen Param 2 Embedding to connect related reports with crop, state and time context, show original evidence and let extension officers assign investigations. On our controlled 48-report benchmark, cross-language Recall@5 increased from 5.21% with keyword retrieval to 88.54% with Param 2. We are building a practical coordination layer, not a chatbot or crop diagnostic system.
+India's agricultural extension teams receive recurring concerns in different languages. KrishiSignal connects related reports with Param 2, adds crop, region and time context, and gives officers an evidence-linked investigation queue. On our controlled five-language evaluation, cross-language top-1 rose from 12.5% to 95.83%. We also tested 1,000 historical records and 100 held-out queries. This is a working local prototype with a public recorded-results demo, designed for a supervised FPO pilot, not a crop diagnosis tool.
 
 ## 90 seconds
-India's agricultural extension network already receives millions of farmer queries. These individual reports can hide shared concerns, especially across regional languages and different wording. An officer needs to know what concerns deserve investigation, where they are being reported and which source records support the decision.
+A farmer describes cotton bollworm in Marathi. Another reports the same concern in Hindi. A third describes it in English. If officers review each call separately, the shared concern can remain hidden.
 
-KrishiSignal is a multilingual agricultural intelligence and response console. Using only BharatGen Param 2 Embedding, we connect semantically related reports, constrain local groups by crop, state and time, and present the original evidence. Officers can investigate, assign responsibility and track progress without generated agricultural advice.
+KrishiSignal is a multilingual incident coordination platform for agricultural extension teams. We use BharatGen Param 2 Embedding as our only AI model to connect related reports; deterministic crop, state and time constraints help prevent inappropriate grouping. Officers inspect original evidence and assign investigations rather than accepting an AI-generated diagnosis.
 
-We tested 48 authored reports, 24 paraphrases and three unrelated queries in English, Hindi, Marathi, Odia and Kannada. Cross-language top-one accuracy rose from 12.5% to 95.83%; pairwise grouping F1 rose from 1.65% to 81.19%. These are controlled results, not independent field accuracy. One unrelated query returned a hit, and we still miss some valid links. Those failures matter for our pilot plan.
+We measured the language gap. On 48 authored reports and 24 positive test queries, cross-language Recall@5 rose from 5.21% with BM25 to 88.54% with Param 2. Grouping F1 reached 81.19%. On a separate historical benchmark with 1,000 reference reports and 100 held-out queries from 20 states, top-ranked crop/query-type agreement improved from 24% to 28%. This modest result is honest weak-label evidence, not verified incident accuracy.
 
-The prototype uses cached report vectors and a local database. One million 512-dimensional float32 vectors would require about two gigabytes of raw storage, with indexing overhead additional. The same official model has a documented self-hosting path. Our next step is an FPO or extension pilot with authorised data and independent labels.
+We also tested abstention: a development-selected cutoff rejected all 12 held-out unrelated examples while retaining all 12 positives. The cutoff is experimental. Local vector retrieval measured 1.514 milliseconds at p95 on 1,000 precomputed vectors; the external API is slower.
 
-KrishiSignal: every farmer's concern, one collective signal.
+Our next step is an independently validated FPO pilot and secure self-hosting of the same official model. KrishiSignal makes shared concerns reviewable and actionable, in the languages India's farmers use.
 
-## Judge Q&A
-**Why Param?** Cross-language meaning matching measured against BM25. Param is the sole AI; no translation or generative model. **Why not another dashboard?** The contribution is evidence-linked, crop/state/time-bounded grouping plus persistent human response assignment. Existing agricultural query analytics are prior work; no claim of first-ever clustering.
+## Judge questions
 
-**Is this a disease detection system?** No. It flags shared reported concerns for investigation; symptoms may have different causes. Counts are reports, not unique people or disease prevalence.
+| Question | Answer |
+|---|---|
+| Why Param 2? | Cross-script retrieval was substantially stronger than BM25 on controlled examples; one model only, no generation. |
+| Isn't this existing analytics? | KCC-CHAKSHU already provides historical insights and alerts. Our contribution is a lightweight multilingual report-to-investigation workflow for smaller organisations; not first-ever agricultural analytics. |
+| Is 95.83% real-world accuracy? | No. 23/24 authored cross-language positives. Historical label agreement is 28%, weakly labelled. Independent agronomic validation is next. |
+| Why only modest historical gain? | Broad crop/query-type labels and numeric codes are imperfect proxies; the benchmark is harder and measures a different outcome. We report it in full. |
+| How reliable is abstention? | 0/12 unrelated accepted at 0.80 in a small held-out stress test, all 12 positives retained. Production cutoff remains 0.55, requiring further validation. |
+| Does it scale nationally? | Measured exact retrieval at 1k records, not national deployment. 8.192 GB raw per million native vectors; use partitioned ANN, cache, background workers and secure metadata store for future scale. |
+| What after event access? | Recorded demo and baseline remain usable. Live inference requires authorised API or self-hosted official Param 2; not another model. |
+| Who buys? | FPOs, NGOs, universities, agricultural extension operators; prospective pilot, no signed customers or validated pricing. |
+| What about wrong groupings? | Source evidence, crop/state/time restrictions and human review. Related concerns are not confirmed disease outbreaks. |
 
-**What is the evaluation weakness?** Small same-author corpus; original run missed ~31.67% of relevant pairs and accepted one of three unrelated queries. Independent bilingual labels, hard negatives and calibrated thresholds needed.
-
-**How does it scale?** Tested local exact search capped at 5k rows/scope; not production. Cache unique texts, queue inference, partition by region/crop/time, add ANN and exact cosine checks. Native 2,048-dimensional raw storage is 8.192 GB per million vectors; 512-dimensional projection 2.048 GB. Reduced-dimension quality must be tested.
-
-**Who adopts it?** FPO/extension teams and helpline operators; begin with a small authorised pilot and measure triage/closure, willingness to pay. No signed customer or government partner claimed.
-
-**After the API ends?** Saved actual evaluation outputs and the explicit baseline are available offline; new inference requires official Param self-host or authorised API. No fake live mode and no shared event key.
+Public replay: https://satpreet-singh-chadha.github.io/KrishiSignal/
+Repository: https://github.com/Satpreet-Singh-Chadha/KrishiSignal
+Full three-minute walkthrough: [DEMO.md](DEMO.md).

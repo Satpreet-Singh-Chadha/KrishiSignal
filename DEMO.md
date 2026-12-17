@@ -1,13 +1,25 @@
-# Three-minute judge demo
+# Judge demonstration — KrishiSignal 2.1
 
-0:00–0:25 — Explain the agricultural extension problem, language fragmentation and human-led investigation; introduce KrishiSignal.
+**No-install public replay:** https://satpreet-singh-chadha.github.io/KrishiSignal/
 
-0:25–0:55 — Open the historical KCC workspace using the keyword baseline. Inspect source records, historical dates, the weather-report group, and district coverage. Explain that 20 records are a convenience excerpt, not current incidence. Assign a team, add an investigation note and save.
+This page uses the actual saved model rankings from the controlled experiment and an illustrative browser-local investigation workflow. It does not perform inference or write to the live backend. No key required. The full local app is separate.
 
-0:55–1:45 — If authorised event API access is still available, start `python src/connect_param.py`, select the authored scenario, Param 2, and a crop/state. Show original evidence for actual groups, search in Hindi/Marathi, compare the keyword baseline, and submit a fictional report. If the service is unavailable, use the recorded evaluation viewer instead. Never claim replay is live.
+## Three-minute walkthrough
 
-1:45–2:25 — Open Model evaluation. Select a recorded query and show the actual cross-language-only returned source texts for BM25 and Param 2 after original evidence import. Explain the 48/24/3 protocol, 88.54% cross-language Recall@5 and 81.19% pair F1. Disclose same-author corpus, missed links and one false acceptance. Do not call it real-world diagnostic accuracy.
+| Time | Show | Say |
+|---|---|---|
+| 0:00–0:25 | Public demo, choose a multilingual test query | Related farmer reports are fragmented across languages; the officer needs evidence and an investigation, not a chatbot. |
+| 0:25–0:55 | Toggle cross-language results; compare returned source texts | Actual saved rankings from Param 2 and BM25; 23/24 vs 3/24 cross-language top-1 matches on authored cases. |
+| 0:55–1:20 | Demonstrate local-browser investigation action | A human reviews evidence and assigns work. This public action is illustrative; local app persists tasks in SQLite. |
+| 1:20–1:50 | If authorised model access remains, show local app with a fictional multilingual report | Choose scenario and Param mode, inspect original reports and assign investigation. If inference unavailable, openly switch to recorded replay or explicit keyword mode. |
+| 1:50–2:25 | Evaluation table and historical benchmark | Controlled cross-language Recall@5 5.21% → 88.54%; grouping F1 1.65% → 81.19%. On genuine historical weak labels, top-1 24% → 28% across 100 held-out queries; not incident-level accuracy. |
+| 2:25–2:45 | Threshold experiment and scale | 7/12 → 0/12 false accepts, 12/12 positives retained; experimental, not deployed. 1,000 vectors, 1.514 ms local p95, excludes inference. |
+| 2:45–3:00 | Architecture and pilot | Single Param 2 model, cache, regional scope, evidence-first workflow, path to self-hosted scale and independent FPO validation. |
 
-2:25–3:00 — Explain prototype constraints, vector cache, planned partitioned index, native vs 512-dimension storage, post-event official self-hosting and a supervised FPO pilot. Finish with the action-oriented value proposition.
+## Local application
 
-Optional record your working screen before event access expires. Never include credentials, registration email or private farmer data in the recording. A public live demo is optional; a private event key must not be served to the public. A local-only link is not a public live demo.
+`python -m pip install -r requirements.txt` then `python src/app.py` for baseline/replay, or `python src/connect_param.py` for authorised live inference. Open `http://127.0.0.1:8765`. Use fictional reports in the demonstration. Do not expose the event key, farmer text or private runtime files. Never call the replay a live AI demo. Do not modify the evidence by rerunning before judging.
+
+## Fallback
+
+If event access has expired, use the public replay and local baseline, show recorded evaluation and explain official self-hosting as the next step. No alternative AI model or simulated live inference.
